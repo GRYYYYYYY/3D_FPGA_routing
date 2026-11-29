@@ -1,0 +1,71 @@
+{
+  "status": "development_batch_terminal",
+  "passed": true,
+  "roles": {
+    "reuse_off": {
+      "status": "legal_evaluated",
+      "scope": "own_current_resource_K8",
+      "baseline": "fresh_serial_current",
+      "evaluation": "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/native/flow/resource/round_002/candidate_00/reuse_off_evaluation",
+      "reused_FULL_STA": false,
+      "cpd_s": 1.3607436066820355e-08,
+      "resources": {
+        "wirelength": 2059567,
+        "SB_pairs": 84,
+        "CB_sources": 5062
+      },
+      "native_reused": false,
+      "native_calls_new": 1,
+      "native_core_seconds_new": 3.739383817,
+      "reused_creation_native_core_seconds": null,
+      "native_core_seconds": 3.739383817,
+      "changed_connections": [
+        {
+          "net": 32091,
+          "pin": 1,
+          "before_s": 1.8672930146568234e-09,
+          "after_s": 8.493392933406341e-10
+        },
+        {
+          "net": 44440,
+          "pin": 1,
+          "before_s": 1.8672930146568234e-09,
+          "after_s": 8.493392933406341e-10
+        }
+      ],
+      "policies": {
+        "strict": {
+          "accepted": false,
+          "reason": "No full-precision strict CPD improvement"
+        },
+        "endpoint_vector": {
+          "accepted": true,
+          "reason": "Exact policy conditions satisfied"
+        },
+        "timing_under_resources": {
+          "accepted": false,
+          "reason": "No exact CPD reduction within resource limits"
+        },
+        "resources_under_timing": {
+          "accepted": true,
+          "reason": "Exact fixed-budget conditions satisfied"
+        }
+      }
+    }
+  },
+  "complete_orchestrator_seconds": 385.6151680275798,
+  "complete_child_process_seconds": 382.97576032951474,
+  "source_sha256": {
+    "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/native/flow/resource/round_002/candidate_00/registration.json": "362258dd59709694846fb2cea6181cf7260c485a428a387b5ce00c193ac3057c",
+    "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/native/flow/resource/round_002/candidate_00/execution_registration.json": "8320527ebe67e28850a95f0569d94c3a7430f368fad41e2e085959f7f0c73fa2",
+    "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/native/flow/resource/round_002/candidate_00/process_costs.json": "cff59975eee7fac407433a2a10d8a6540d2582e86a3eb34fca48fc81bc9db621",
+    "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/native/flow/resource/round_002/candidate_00/progress.json": "d2c75d04e3da5b7b0c1a725aa5b65a6b1d7ea8a6934340dac0260e6c8165593d",
+    "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/native/flow/resource/round_002/candidate_00/reuse_off_decisions.json": "07b67a00f5bbde96140b6763c64bf0f669b09b7b51bcbb1cf7b7a4adda7a9305",
+    "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/native/flow/resource/round_002/candidate_00/reuse_off_strict_state.json": "c14ead18d8029bb3a9adf1603ae5a5a06810fef7a07697e718072d645aba7a71",
+    "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/native/flow/resource/round_002/candidate_00/reuse_off_timing_under_resources_state.json": "c14ead18d8029bb3a9adf1603ae5a5a06810fef7a07697e718072d645aba7a71",
+    "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/native/flow/resource/round_002/candidate_00/reuse_off_endpoint_vector_state.json": "0b8e6e287330eeadbce21e3bbd0ec48e40f4a5b5c2e4cf6a3ee4aacdeb0db508",
+    "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/native/flow/resource/round_002/candidate_00/reuse_off_resources_under_timing_state.json": "0b8e6e287330eeadbce21e3bbd0ec48e40f4a5b5c2e4cf6a3ee4aacdeb0db508"
+  },
+  "execution_policy": "domain_first_stop_on_resource_accept",
+  "qualification": "Domain-first resource acceptance suppresses only the optional OFF diagnostic after a fully checked ON candidate passes. Skipped outcomes have no inferred metrics or rejection decision. Cross-batch exact free-native reuse is explicit; acceptance is fresh. Historical creation/core time is not newly executed time. Complete shared multi-arm development workflow cost, not a standalone configuration runtime. Individual failures do not stop other arms or the research goal. Further searches must use each accepted current state and updated occupancy/STA."
+}

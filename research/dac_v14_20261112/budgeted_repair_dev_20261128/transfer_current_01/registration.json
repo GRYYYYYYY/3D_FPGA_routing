@@ -1,0 +1,24 @@
+{
+  "seeds": [
+    21,
+    23
+  ],
+  "family": "heldout_*_s{seed}_hybrid_o_n60_w100_p0_a0",
+  "labels": [
+    "clstm_like.small",
+    "conv_layer",
+    "robot_rl",
+    "tpu_like.small.os",
+    "tpu_like.small.ws"
+  ],
+  "source_sha256": {
+    "current_branch_repair.py": "e30e6cb560d067bbc2d2133fd9a3265c82effdacdf223441089a3a5cb22648a6",
+    "pool.py": "6d1f39fe8c41c6f49a92acdea14ec5020a39971759df4d3c63eca5b001d6dfe3",
+    "expand.py": "086bc89c3733fe289a9b1feca319ca31889a4e21245ef4aef9f3839c3ee53906",
+    "boundary_bfs.cpp": "4c36ab3386e78622e37ed1cffb4ffbf09d83e83f97ba1e5d4939ba9c3b26d9d8",
+    "boundary_bfs.so": "0deda56819a6548028cc7202dc066355f4be6cec092b1769f96410adb1427a0f",
+    "budget_selection.py": "cfd4216a3e08f8e58c788ad64fa254fde16dbadf281cb4cb9fd6e5f5f614e3fe"
+  },
+  "design_split": "TPU and CLSTM development families, conv_layer and robot_rl transfer for this selector. All listed P0 roots retained including illegal/missing. WS and OS are related TPU dataflows. One frozen grouping/selection policy for every root; no per-circuit parameters. Two-step fixed-current comparison following accepted joint budget choices.",
+  "input_boundary": "Fixed pre-existing packing/placement/root route. A legal root without an equivalent observer receipt gets fresh FULL/STA load before repair. Record unavailable or illegal original roots separately from repair failure."
+}

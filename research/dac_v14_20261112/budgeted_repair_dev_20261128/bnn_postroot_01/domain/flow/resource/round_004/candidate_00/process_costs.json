@@ -1,0 +1,78 @@
+[
+  {
+    "tag": "reuse_on_native",
+    "command": [
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/../../../.venv/bin/python",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/src/run_serial_seed_resource_state_analysis_stream_v1.py",
+      "--source",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/domain/flow/resource/round_003/candidate_00/reuse_on_evaluation/runs/state",
+      "--batch",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/domain/flow/resource/round_004/candidate_00/reuse_on",
+      "--native-cases",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/domain/flow/resource/round_004/candidate_00/request.txt",
+      "--objective",
+      "weighted_soft",
+      "--seed-order",
+      "delay_rr_id",
+      "--vertical-cost-weight",
+      "0",
+      "--domain-feedback",
+      "--crossing-domain",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/domain/flow/resource/round_004/candidate_00/domain.txt"
+    ],
+    "returncode": 0,
+    "status": "completed",
+    "complete_process_seconds": 153.31521439924836
+  },
+  {
+    "tag": "reuse_on_audit",
+    "command": [
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/../../../.venv/bin/python",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/src/audit_native_feedback_objective_cached.py",
+      "--batch",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/domain/flow/resource/round_004/candidate_00",
+      "--role",
+      "reuse_on",
+      "--cache",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/BNN_interleaved_timing_03/native_0/flow/resource_flow/joint_graph_indexes/audit_cache",
+      "--output",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/domain/flow/resource/round_004/candidate_00/reuse_on_audit"
+    ],
+    "returncode": 0,
+    "status": "completed",
+    "complete_process_seconds": 38.42961026355624
+  },
+  {
+    "tag": "reuse_on_domain_audit",
+    "command": [
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/../../../.venv/bin/python",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/audit_failure_release_domain.py",
+      "--batch",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/domain/flow/resource/round_004/candidate_00",
+      "--role",
+      "reuse_on"
+    ],
+    "returncode": 0,
+    "status": "completed",
+    "complete_process_seconds": 10.782860837876797
+  },
+  {
+    "tag": "reuse_on_FULL_STA",
+    "command": [
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/../../../.venv/bin/python",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/run_serial_census_state_analysis_stream_v1.py",
+      "--source",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/domain/flow/resource/round_003/candidate_00/reuse_on_evaluation/runs/state",
+      "--batch",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/domain/flow/resource/round_004/candidate_00/reuse_on_evaluation",
+      "--candidate-route",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/budgeted_repair_dev_20261128/bnn_postroot_01/domain/flow/resource/round_004/candidate_00/reuse_on_audit/candidate.route",
+      "--full-graph-cache",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/research/dac_v14_20261112/BNN_interleaved_timing_03/native_0/flow/resource_flow/joint_graph_indexes/full_cache",
+      "--timing-echo"
+    ],
+    "returncode": 0,
+    "status": "completed",
+    "complete_process_seconds": 206.1943478025496
+  }
+]
