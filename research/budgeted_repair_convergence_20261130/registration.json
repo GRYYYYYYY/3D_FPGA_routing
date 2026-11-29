@@ -1,0 +1,54 @@
+{
+  "base": "45be4af37052effe6a04a7854a642af3eec46767",
+  "start_utc": "2026-11-29",
+  "original_head": "b132a1d13eec8351cfcdc371bfc03611f678291b",
+  "original_worktree": "main, README.md modified, 462 untracked status entries",
+  "remote_base": "45be4af37052effe6a04a7854a642af3eec46767",
+  "observed_processes": "pre-existing Vivado MCP servers/sessions and python3 PID 925799; no VPR experiment at inspection",
+  "threads": 1,
+  "aggregate_wall_s": 86400,
+  "online_wall_s": 600,
+  "root_cap_s": 1800,
+  "scope_rule": "C (restricted for a measured resource deficit, all if timing-only or no complete verified native route)",
+  "development": "nine previously observed P0 roots; all 15 registered rows indexed",
+  "calibration": {
+    "cases": [
+      "clstm_like.small_s23",
+      "robot_rl_s21",
+      "tpu_like.small.os_s21"
+    ],
+    "cb_miss_weights": [
+      0.5,
+      2
+    ],
+    "sb_miss_weight": 0,
+    "unit": "dimensionless multiplier on configurable crossing destination congestion, before (1-criticality) weighting; SB x1, CB x1.5 or x3. RC delay unchanged",
+    "ranking": "most complete accepted roots, then least sum of elapsed wall times; online N1 executes zero followed by winning weight once",
+    "attempts": "each development setting executes the full independent common prefix, stop at first pass"
+  },
+  "controls": [
+    "clstm_like.small_s25",
+    "robot_rl_s21"
+  ],
+  "control_method": "B fixed full augmented forward with identical 600s run",
+  "bnns": "existing evidence only",
+  "remote_baseline_checked": "45be4af37052effe6a04a7854a642af3eec46767",
+  "observer": "1d96dcf0d70178757bb446248d73633d0186e26a786ac3c0035c596813eec268",
+  "historical_identity_index": "asset_manifest.json",
+  "replay_scope_decision": {
+    "A_complete": 6,
+    "B_complete": 6,
+    "C_complete": 8,
+    "first_choice_C_additions": [
+      "clstm_like.small_s25",
+      "robot_rl_s21"
+    ],
+    "new_FULL_STA": 0
+  },
+  "execution_fixes_during_development": [
+    "Added cache-miss handling on identity mismatch after the seven exact-signature replay hits. The independent methods do not use historical hits.",
+    "Classified the frozen native audit’s explicit RR-capacity rejection for original-pool fallback. No such rejection in preceding runs.",
+    "Allowed ROUTING_DATA outside a Git worktree. The active worktree data location is unchanged."
+  ],
+  "workspace_created_utc": "2026-11-29T17:45:09+00:00"
+}

@@ -1,0 +1,2392 @@
+{
+  "clstm_like.small_s21": {
+    "tags": {
+      "circuit": "clstm_like.small",
+      "family": "hybrid_o",
+      "seed": 21,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/clstm_like.small_s21/recovery/registration.json",
+    "root_execution": "completed",
+    "root_verified": true,
+    "damage": {
+      "2083": [
+        1
+      ],
+      "5608": [
+        9,
+        165,
+        543,
+        625
+      ],
+      "11245": [
+        1
+      ]
+    },
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/clstm_like.small.blif": "4ee082ec6338c9a8a05d4447263a6e4a944b3cae762e6f4ed3f7a885e6690f8f",
+      "results/architecture_flow_20261027/runs/heldout_clstm_like.small_s21_hybrid_o_n60_w100_p0_place/packed.net": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "results/architecture_flow_20261027/runs/heldout_clstm_like.small_s21_hybrid_o_n60_w100_p0_place/placed.place": "60c94397fe6af40451e9ce320cf4f8f1f9583b626c6b310b345981abfbb94cfb",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_clstm_like.small_s21_hybrid_o_n60_w100_p0_a0/packed.net": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_clstm_like.small_s21_hybrid_o_n60_w100_p0_a0/placed.place": "60c94397fe6af40451e9ce320cf4f8f1f9583b626c6b310b345981abfbb94cfb"
+    },
+    "order": [
+      2083,
+      5608,
+      11245
+    ],
+    "root_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "4ee082ec6338c9a8a05d4447263a6e4a944b3cae762e6f4ed3f7a885e6690f8f",
+      "graph": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "packed": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "placement": "60c94397fe6af40451e9ce320cf4f8f1f9583b626c6b310b345981abfbb94cfb",
+      "route": "9c96c2f991ccd6356c3d1b093ef29c47ff035c7bb0cd1c545ae49d389e161619"
+    },
+    "reduced_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "4ee082ec6338c9a8a05d4447263a6e4a944b3cae762e6f4ed3f7a885e6690f8f",
+      "graph": "d27dbabd1c97819a0647d642441a055fca95a9f0ec409fef8f0fed5790a7773c",
+      "packed": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "placement": "60c94397fe6af40451e9ce320cf4f8f1f9583b626c6b310b345981abfbb94cfb",
+      "route": "a2ce9291a37a78929273edb98f5815eefeee34880b6014f636b0d3b4e7ef000d"
+    },
+    "analysis": [
+      "--analysis",
+      "--device",
+      "fixture",
+      "--route_chan_width",
+      "100",
+      "--seed",
+      "21",
+      "--num_workers",
+      "1",
+      "--clock_modeling",
+      "ideal",
+      "--check_route",
+      "full",
+      "--verify_file_digests",
+      "off",
+      "--verify_route_file_switch_id",
+      "on",
+      "--timing_report_npaths",
+      "10",
+      "--merge_constant_generators",
+      "off",
+      "--read_rr_graph",
+      "{graph}",
+      "--net_file",
+      "{packed}",
+      "--place_file",
+      "{placement}",
+      "--route_file",
+      "{route}"
+    ],
+    "constraints_sha256": "ae9d866410ad48828baa2edf5231c29ac378f7035f0aca67935adbe9a2be4424",
+    "budgets": {
+      "wirelength": 227472,
+      "SB_pairs": 9,
+      "CB_sources": 915
+    },
+    "CPD_s": 6.961975440589185e-09,
+    "hold": "zero newly/worsened violating hold endpoints under frozen comparison",
+    "original_pool": {
+      "2083": [
+        "112defd9ecb48cddcbec3a392efcbf19ca00508f447777b6d26d594244087a9f",
+        "61f9d48117680c3bea9e3e8ad053daee2cf7eee3a4e6c775afa1645e6799f072"
+      ],
+      "5608": [
+        "3abd122b230515e0473cf23f939bc093961fe24309b73116a033d97bbe5604bd",
+        "aad32f4423bd217bbe022896e71facc8bfd1435396ed8981896c9415eeaa0eb6",
+        "f9360d9b6b750b2f7a7c21c9faf2fd2a8fd701303b7c24fff29c076cd158804a"
+      ],
+      "11245": [
+        "15d6e5450647d5bc9d2bd99d6f13f8eb048bec4310cf0413298301e776ce8727",
+        "2a5ef98ac77aede3ce757c54c37839690d85018e40e46970d045a7ac54c76528"
+      ]
+    },
+    "original_pool_sha256": "eeab26470e55bacddab5bc0b6ce705f978f3bea02926f7b7e863fe2a200f1683",
+    "native_trees": {
+      "2083": "b80298d80cc486d382a35a7ee2d21c4bfa57395dc1128bf79c169672a254a0ac",
+      "5608": "c49144c4cf9018565abf886e70fb52b01eccee3e099259e1f0a80f74537ccb0e",
+      "11245": "45c3801911ebcf976627893c70445ddac03364d583e7eeee30b2528d798d6976"
+    },
+    "augmented_pool": {
+      "2083": [
+        "112defd9ecb48cddcbec3a392efcbf19ca00508f447777b6d26d594244087a9f",
+        "61f9d48117680c3bea9e3e8ad053daee2cf7eee3a4e6c775afa1645e6799f072",
+        "b80298d80cc486d382a35a7ee2d21c4bfa57395dc1128bf79c169672a254a0ac"
+      ],
+      "5608": [
+        "3abd122b230515e0473cf23f939bc093961fe24309b73116a033d97bbe5604bd",
+        "aad32f4423bd217bbe022896e71facc8bfd1435396ed8981896c9415eeaa0eb6",
+        "c49144c4cf9018565abf886e70fb52b01eccee3e099259e1f0a80f74537ccb0e",
+        "f9360d9b6b750b2f7a7c21c9faf2fd2a8fd701303b7c24fff29c076cd158804a"
+      ],
+      "11245": [
+        "15d6e5450647d5bc9d2bd99d6f13f8eb048bec4310cf0413298301e776ce8727",
+        "2a5ef98ac77aede3ce757c54c37839690d85018e40e46970d045a7ac54c76528",
+        "45c3801911ebcf976627893c70445ddac03364d583e7eeee30b2528d798d6976"
+      ]
+    },
+    "fixed_background": "b1d37bfe5e75a5f5b9df8d50873f5bbb9f3669726aadac187065f34fa4fd4693",
+    "background_definition": "unchanged root traces outside damaged net IDs; retained branches inside damaged nets",
+    "observer_package": "1d96dcf0d70178757bb446248d73633d0186e26a786ac3c0035c596813eec268",
+    "root_manifest": "results/architecture_flow_20261027/runs/heldout_clstm_like.small_s21_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_observation": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/clstm_like.small_s21/root",
+    "native": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/direct_native/clstm_like.small_s21/completion.json"
+  },
+  "clstm_like.small_s23": {
+    "tags": {
+      "circuit": "clstm_like.small",
+      "family": "hybrid_o",
+      "seed": 23,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/clstm_like.small_s23/recovery/registration.json",
+    "root_execution": "completed",
+    "root_verified": true,
+    "damage": {
+      "2146": [
+        1
+      ],
+      "2148": [
+        1,
+        2
+      ],
+      "2302": [
+        1
+      ],
+      "2308": [
+        2
+      ],
+      "2309": [
+        2
+      ],
+      "5797": [
+        1
+      ],
+      "8099": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "9215": [
+        3
+      ],
+      "9777": [
+        2,
+        3
+      ]
+    },
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/clstm_like.small.blif": "4ee082ec6338c9a8a05d4447263a6e4a944b3cae762e6f4ed3f7a885e6690f8f",
+      "results/architecture_flow_20261027/runs/heldout_clstm_like.small_s23_hybrid_o_n60_w100_p0_place/packed.net": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "results/architecture_flow_20261027/runs/heldout_clstm_like.small_s23_hybrid_o_n60_w100_p0_place/placed.place": "345c7c39fe59a5168cd087405d12898275b9500098e8b76d99950a7b462df0f3",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_clstm_like.small_s23_hybrid_o_n60_w100_p0_a0/packed.net": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_clstm_like.small_s23_hybrid_o_n60_w100_p0_a0/placed.place": "345c7c39fe59a5168cd087405d12898275b9500098e8b76d99950a7b462df0f3"
+    },
+    "order": [
+      2146,
+      2148,
+      2302,
+      2308,
+      2309,
+      5797,
+      8099,
+      9215,
+      9777
+    ],
+    "root_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "4ee082ec6338c9a8a05d4447263a6e4a944b3cae762e6f4ed3f7a885e6690f8f",
+      "graph": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "packed": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "placement": "345c7c39fe59a5168cd087405d12898275b9500098e8b76d99950a7b462df0f3",
+      "route": "8846967908cc8d6aca97b50297b297f610b385bc9bfa543c68cc4acbeed800e2"
+    },
+    "reduced_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "4ee082ec6338c9a8a05d4447263a6e4a944b3cae762e6f4ed3f7a885e6690f8f",
+      "graph": "d27dbabd1c97819a0647d642441a055fca95a9f0ec409fef8f0fed5790a7773c",
+      "packed": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "placement": "345c7c39fe59a5168cd087405d12898275b9500098e8b76d99950a7b462df0f3",
+      "route": "074b9ed357b18818f0c2129099cadc45c963c00f7f076957a20fb4af4b639d2f"
+    },
+    "analysis": [
+      "--analysis",
+      "--device",
+      "fixture",
+      "--route_chan_width",
+      "100",
+      "--seed",
+      "23",
+      "--num_workers",
+      "1",
+      "--clock_modeling",
+      "ideal",
+      "--check_route",
+      "full",
+      "--verify_file_digests",
+      "off",
+      "--verify_route_file_switch_id",
+      "on",
+      "--timing_report_npaths",
+      "10",
+      "--merge_constant_generators",
+      "off",
+      "--read_rr_graph",
+      "{graph}",
+      "--net_file",
+      "{packed}",
+      "--place_file",
+      "{placement}",
+      "--route_file",
+      "{route}"
+    ],
+    "constraints_sha256": "ae9d866410ad48828baa2edf5231c29ac378f7035f0aca67935adbe9a2be4424",
+    "budgets": {
+      "wirelength": 227390,
+      "SB_pairs": 53,
+      "CB_sources": 1159
+    },
+    "CPD_s": 7.147801461826475e-09,
+    "hold": "zero newly/worsened violating hold endpoints under frozen comparison",
+    "original_pool": {
+      "2146": [
+        "155d19f7427b3a89dd9101e463622801a8e9437adfee1daccfcf535c9e60675f",
+        "9e0d7e687af52b10f1c85089b611d4bc436c2bd86e316ccf56f7d6a9d39b0959"
+      ],
+      "2148": [
+        "1af776cc343a4b90726ab1497f56bdfbc10bcae5dc4100976905f4e5efe2f10d",
+        "951884893eb4eaecc3f8910655e3f02dcba5afabbc8a7b9e78bb6abb3d50c34e",
+        "9b9db985cfad8f67cf5c65cc4c2e5b1f82e5ced846898a3d5baed3de13db3ae7",
+        "e4ef43987360a0c2f2bf9e4a707def82bdaa8b2eae26f5040224dc5f6ca976ea"
+      ],
+      "2302": [
+        "4841523d06c989e8ba3a578c0a740a5e32b9eb974ea5549bfda5b44ec074b80b",
+        "baf9e9005d61b465014a22009f7f477e7af9539824dcb59dcd46af15f9e61eb1"
+      ],
+      "2308": [
+        "8763326b7edcdcf4beca93b205a3f1a906cb45ec2cb28c2bf4572581493c93d1",
+        "9b4afb4c16803724bfe1e4cd8f15fbd4b51cbd408d1944de713d1b28f2bc988b"
+      ],
+      "2309": [
+        "01516069a7b960e7f7b6aa8405d49271bcbef1ba4947764f1d6c978da5d9e7b3",
+        "9fe3d122fc637d7e0cba74d085b38fe664dda078982835be69ef230cfcbeaf1e"
+      ],
+      "5797": [
+        "8adf7a65192a138f534747cc802d26d1f100def7b7d1ec715f237520e7fa5c09",
+        "9322f30c84ebf4a1a774b40bdc0413b12246cc7fd0de67e5badabbbcbdc50f6c"
+      ],
+      "8099": [
+        "07e9c2dc8a6fc0fb10058c73381bdcf1867b0ca879e4fbdd9a1d0cd1de6e121b",
+        "13f50f83079ce42565504865305c555cd056073020aa2c638e25cc22a4ea1a64",
+        "1ef40c3ea456b12e6d6a0e2b46224433c0d4e16d618ca25b8fd4f7f57151c4b3",
+        "2275e1f64fc3d893d957c65fc97246ff05a9189c1b240a91e9e20251ac4120be",
+        "8620fbe12e20237799bc76f97ffc1da01ffd4397cf0d1554701338414b39b9b5",
+        "8a8f44a65548280457272d150683762d95644958e586e1496680f433b436447f",
+        "9d1cc54c2ca4a3c1a7bd4a2dde46cd10eac167c816ce1b46277380f6aaa0bc80",
+        "a428fd9eab17299bc18fcc59da9b6852042dcbcdff9646a198a154b3800629c8",
+        "bbd2a6b426cc4236d0a72323bafda167fe83cd9ce4f48aceaa2615d7fe816006",
+        "e870df4594db4cb5f82eb6c1433328a2b4d79addfe32f67962b605e2b09b33c0",
+        "f500c5655c3d386f141466d3e3e420510369faddbf90c6c4791a8a5dd6799473"
+      ],
+      "9215": [
+        "2c1e61ecb271816b3eb0622db11ad5b949542f6a79bb7b7d6b90d9061f03c256",
+        "4ff74dbf50de2393d112eb044ca766f2b28d78c6ddbb15bdff5faa867c1f4b6f",
+        "c9ca8649cc06b031249c566cb3ef154e08a5c4aea52e5cda4566e9e7f8af2606"
+      ],
+      "9777": [
+        "9e33ad059fad218c44df28c16f0f24461e6ca3f5d099d35e2ae99fdc72fb5917",
+        "b1f83d871ec813936c1629d35f077de55af8090fd8424ed134520f4e9ee2cc3c",
+        "f6604b7dbc43b67683bbe0561d2d9051eb9a489a029382c7b78cf58082437a55"
+      ]
+    },
+    "original_pool_sha256": "3ed9c2b9da0e716d2a7019046784e37ef96d36378e4890b40f0cd8a8fc517428",
+    "native_trees": {
+      "2146": "2ad487bb240e7be2d3d04e9f416e3628cab71855e3d16e08c1858df90792fa28",
+      "2148": "9b9db985cfad8f67cf5c65cc4c2e5b1f82e5ced846898a3d5baed3de13db3ae7",
+      "2302": "a1968e0430c9ebcd280c97430055f5cf5476046d6fcd56ca13965a7962393ca8",
+      "2308": "8763326b7edcdcf4beca93b205a3f1a906cb45ec2cb28c2bf4572581493c93d1",
+      "2309": "122d6e95ba6e813240731c2ec1862e53886537307243c9b77bcc27763848719b",
+      "5797": "04d04e7300ae60f78009524b4a2100a11530f8dd51414d7fffbaddca91e76fdf",
+      "8099": "eafd482fbf9f8c5657337d4c7b2688fb69682ad76d99c9dc5752b578c5ef7964",
+      "9215": "5ac9511267bbef8edb717c4d4606805d0ebe8cdf00688343b1fcf649826799d2",
+      "9777": "39ba85501a3927d57d5566931b8a1e0894116fc054ddf5811a3904d4dff60db5"
+    },
+    "augmented_pool": {
+      "2146": [
+        "155d19f7427b3a89dd9101e463622801a8e9437adfee1daccfcf535c9e60675f",
+        "2ad487bb240e7be2d3d04e9f416e3628cab71855e3d16e08c1858df90792fa28",
+        "9e0d7e687af52b10f1c85089b611d4bc436c2bd86e316ccf56f7d6a9d39b0959"
+      ],
+      "2148": [
+        "1af776cc343a4b90726ab1497f56bdfbc10bcae5dc4100976905f4e5efe2f10d",
+        "951884893eb4eaecc3f8910655e3f02dcba5afabbc8a7b9e78bb6abb3d50c34e",
+        "9b9db985cfad8f67cf5c65cc4c2e5b1f82e5ced846898a3d5baed3de13db3ae7",
+        "e4ef43987360a0c2f2bf9e4a707def82bdaa8b2eae26f5040224dc5f6ca976ea"
+      ],
+      "2302": [
+        "4841523d06c989e8ba3a578c0a740a5e32b9eb974ea5549bfda5b44ec074b80b",
+        "a1968e0430c9ebcd280c97430055f5cf5476046d6fcd56ca13965a7962393ca8",
+        "baf9e9005d61b465014a22009f7f477e7af9539824dcb59dcd46af15f9e61eb1"
+      ],
+      "2308": [
+        "8763326b7edcdcf4beca93b205a3f1a906cb45ec2cb28c2bf4572581493c93d1",
+        "9b4afb4c16803724bfe1e4cd8f15fbd4b51cbd408d1944de713d1b28f2bc988b"
+      ],
+      "2309": [
+        "01516069a7b960e7f7b6aa8405d49271bcbef1ba4947764f1d6c978da5d9e7b3",
+        "122d6e95ba6e813240731c2ec1862e53886537307243c9b77bcc27763848719b",
+        "9fe3d122fc637d7e0cba74d085b38fe664dda078982835be69ef230cfcbeaf1e"
+      ],
+      "5797": [
+        "04d04e7300ae60f78009524b4a2100a11530f8dd51414d7fffbaddca91e76fdf",
+        "8adf7a65192a138f534747cc802d26d1f100def7b7d1ec715f237520e7fa5c09",
+        "9322f30c84ebf4a1a774b40bdc0413b12246cc7fd0de67e5badabbbcbdc50f6c"
+      ],
+      "8099": [
+        "07e9c2dc8a6fc0fb10058c73381bdcf1867b0ca879e4fbdd9a1d0cd1de6e121b",
+        "13f50f83079ce42565504865305c555cd056073020aa2c638e25cc22a4ea1a64",
+        "1ef40c3ea456b12e6d6a0e2b46224433c0d4e16d618ca25b8fd4f7f57151c4b3",
+        "2275e1f64fc3d893d957c65fc97246ff05a9189c1b240a91e9e20251ac4120be",
+        "8620fbe12e20237799bc76f97ffc1da01ffd4397cf0d1554701338414b39b9b5",
+        "8a8f44a65548280457272d150683762d95644958e586e1496680f433b436447f",
+        "9d1cc54c2ca4a3c1a7bd4a2dde46cd10eac167c816ce1b46277380f6aaa0bc80",
+        "a428fd9eab17299bc18fcc59da9b6852042dcbcdff9646a198a154b3800629c8",
+        "bbd2a6b426cc4236d0a72323bafda167fe83cd9ce4f48aceaa2615d7fe816006",
+        "e870df4594db4cb5f82eb6c1433328a2b4d79addfe32f67962b605e2b09b33c0",
+        "eafd482fbf9f8c5657337d4c7b2688fb69682ad76d99c9dc5752b578c5ef7964",
+        "f500c5655c3d386f141466d3e3e420510369faddbf90c6c4791a8a5dd6799473"
+      ],
+      "9215": [
+        "2c1e61ecb271816b3eb0622db11ad5b949542f6a79bb7b7d6b90d9061f03c256",
+        "4ff74dbf50de2393d112eb044ca766f2b28d78c6ddbb15bdff5faa867c1f4b6f",
+        "5ac9511267bbef8edb717c4d4606805d0ebe8cdf00688343b1fcf649826799d2",
+        "c9ca8649cc06b031249c566cb3ef154e08a5c4aea52e5cda4566e9e7f8af2606"
+      ],
+      "9777": [
+        "39ba85501a3927d57d5566931b8a1e0894116fc054ddf5811a3904d4dff60db5",
+        "9e33ad059fad218c44df28c16f0f24461e6ca3f5d099d35e2ae99fdc72fb5917",
+        "b1f83d871ec813936c1629d35f077de55af8090fd8424ed134520f4e9ee2cc3c",
+        "f6604b7dbc43b67683bbe0561d2d9051eb9a489a029382c7b78cf58082437a55"
+      ]
+    },
+    "fixed_background": "2c842a0ae913eb7a7b289bf37ec298660452b05f44490f2722efe5b0a2c770e2",
+    "background_definition": "unchanged root traces outside damaged net IDs; retained branches inside damaged nets",
+    "observer_package": "1d96dcf0d70178757bb446248d73633d0186e26a786ac3c0035c596813eec268",
+    "root_manifest": "results/architecture_flow_20261027/runs/heldout_clstm_like.small_s23_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_observation": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/clstm_like.small_s23/root",
+    "native": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/direct_native/clstm_like.small_s23/completion.json",
+    "augmented_pool_digest": "0ada308cea641455a8fa90d8b4b54a3b03aec69d81f13a515eb9d9fa539760fa",
+    "active": [
+      2148,
+      5797,
+      8099,
+      9215,
+      9777
+    ],
+    "augmented_evidence": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/deficit/clstm_like.small_s23/completion.json"
+  },
+  "clstm_like.small_s25": {
+    "tags": {
+      "circuit": "clstm_like.small",
+      "family": "hybrid_o",
+      "seed": 25,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/clstm_like.small_s25/recovery/registration.json",
+    "root_execution": "completed",
+    "root_verified": true,
+    "damage": {
+      "149": [
+        1
+      ],
+      "373": [
+        1
+      ],
+      "2394": [
+        1
+      ],
+      "2396": [
+        1
+      ],
+      "2563": [
+        1,
+        2
+      ],
+      "5443": [
+        2
+      ],
+      "9046": [
+        1
+      ],
+      "12053": [
+        1
+      ]
+    },
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/clstm_like.small.blif": "4ee082ec6338c9a8a05d4447263a6e4a944b3cae762e6f4ed3f7a885e6690f8f",
+      "results/architecture_flow_20261027/runs/heldout_clstm_like.small_s25_hybrid_o_n60_w100_p0_place/packed.net": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "results/architecture_flow_20261027/runs/heldout_clstm_like.small_s25_hybrid_o_n60_w100_p0_place/placed.place": "2eae48a9f5989b445927a28863e65236e65d38d80cc8e0c4500b8e619b64391d",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_clstm_like.small_s25_hybrid_o_n60_w100_p0_a0/packed.net": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_clstm_like.small_s25_hybrid_o_n60_w100_p0_a0/placed.place": "2eae48a9f5989b445927a28863e65236e65d38d80cc8e0c4500b8e619b64391d"
+    },
+    "order": [
+      149,
+      373,
+      2394,
+      2396,
+      2563,
+      5443,
+      9046,
+      12053
+    ],
+    "root_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "4ee082ec6338c9a8a05d4447263a6e4a944b3cae762e6f4ed3f7a885e6690f8f",
+      "graph": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "packed": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "placement": "2eae48a9f5989b445927a28863e65236e65d38d80cc8e0c4500b8e619b64391d",
+      "route": "4a0725d79d628362fdcfd9f7f01866468a1d87cf7c10b967a65cd138af4bc67f"
+    },
+    "reduced_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "4ee082ec6338c9a8a05d4447263a6e4a944b3cae762e6f4ed3f7a885e6690f8f",
+      "graph": "d27dbabd1c97819a0647d642441a055fca95a9f0ec409fef8f0fed5790a7773c",
+      "packed": "f429baa8dc9f76383da0464fce5843d8eeb4432003143d1c5ae72207d1d85880",
+      "placement": "2eae48a9f5989b445927a28863e65236e65d38d80cc8e0c4500b8e619b64391d",
+      "route": "89af40eff475b0b5ef1cc1d38a49080bd6b359acb09bae6ecf78e1efbe7daae8"
+    },
+    "analysis": [
+      "--analysis",
+      "--device",
+      "fixture",
+      "--route_chan_width",
+      "100",
+      "--seed",
+      "25",
+      "--num_workers",
+      "1",
+      "--clock_modeling",
+      "ideal",
+      "--check_route",
+      "full",
+      "--verify_file_digests",
+      "off",
+      "--verify_route_file_switch_id",
+      "on",
+      "--timing_report_npaths",
+      "10",
+      "--merge_constant_generators",
+      "off",
+      "--read_rr_graph",
+      "{graph}",
+      "--net_file",
+      "{packed}",
+      "--place_file",
+      "{placement}",
+      "--route_file",
+      "{route}"
+    ],
+    "constraints_sha256": "ae9d866410ad48828baa2edf5231c29ac378f7035f0aca67935adbe9a2be4424",
+    "budgets": {
+      "wirelength": 234721,
+      "SB_pairs": 29,
+      "CB_sources": 1218
+    },
+    "CPD_s": 6.557101084325723e-09,
+    "hold": "zero newly/worsened violating hold endpoints under frozen comparison",
+    "original_pool": {
+      "149": [
+        "08bf7370f763f9d72d1901fd8e2e9986354f8b010ab4904f8fca895d4539d64d",
+        "562184c99a0c66b2cfb08c8f0558a0aeb9b4f533acddd2472ea31953082b896c"
+      ],
+      "373": [
+        "59b57a602ff33545a823e0bd92ef7bbb386d7ea88f353d3b86b57782d5e49cb8",
+        "cd94ef2a3169668f167f23be9513a64640734813a2a3e8b4100883e4b1e62441"
+      ],
+      "2394": [
+        "9168fe3e04a1d39cd8e9c0f6945b9eee3e806421ca1f3cde5d0e3286796c7fb6",
+        "c8833d696535d999a3398b6ffedc50b0b31812e41b3dac7a84b4767f4d08b977"
+      ],
+      "2396": [
+        "851cd1069f1317ee32000ce7fcfc365bf0bddbfeeefa9608cb3bcdd2da0d32ce",
+        "b6f99753850cac71d5739dee940cec1714f0d9a059ed4b5ba6acb405c3e1aaac"
+      ],
+      "2563": [
+        "080df679c1292e4449b23a512fa562dea45f0b2cab6eb658bcbe00e17f552325",
+        "d4696dc7d18c57edc82bbe984cb2fed39e5f2b2a42274b845786aa42d60f5972"
+      ],
+      "5443": [
+        "be94b5a366cbe38138b26563bb0cb587b59cb3f907dbaaf93a22470abc9aa071",
+        "d08ea223baca09d5eb3d01571873063efc498a4e0584f292db3cadb4aff351f1"
+      ],
+      "9046": [
+        "1c3bdf2e3cfd02b7d24bb5aef5c9578049f9c74b5f15a3678a61f76ff14d101d",
+        "471d49a8a9fb78ba2c5a211b6136998623e87bb833fd7a77ad68a7dae1386977"
+      ],
+      "12053": [
+        "23b9439e1e90f57fbcce42bcfbeae3b4e6517181bc3b8768ddd02ae63da3258d",
+        "90c7656f761925a01db8ec9375942f6427474722237e6b58795aed9c4c37e11e",
+        "f71de87802478b753db4511a3ec839b37716992b52de52b9d006df233a857214"
+      ]
+    },
+    "original_pool_sha256": "a0d7e86e0a1571fdd94abe4aa393fbd85be21e8b37b5519e54e2ec918b666858",
+    "native_trees": {
+      "149": "08bf7370f763f9d72d1901fd8e2e9986354f8b010ab4904f8fca895d4539d64d",
+      "373": "59b57a602ff33545a823e0bd92ef7bbb386d7ea88f353d3b86b57782d5e49cb8",
+      "2394": "c8833d696535d999a3398b6ffedc50b0b31812e41b3dac7a84b4767f4d08b977",
+      "2396": "87b9982b2f038d52ac28586e21a17163dddc4e115a65c649fbeae907d12bc48c",
+      "2563": "66ed704b5de02f2db0784cd579e3dc3984c8f502b4a2f4725892c438bc35dc34",
+      "5443": "c149a55ae1b1715a9383f3bebd8c3d93e1836307d4df5499c4d6fd361cc50b9c",
+      "9046": "f06bf4b117f8fcee2f8ab2ccff2419aef00035133e420910f0423f3515e61973",
+      "12053": "0d95242307a7e63a106d5d7557e3d76c52f0ffd5a69af3a9836faa8e3a49cc41"
+    },
+    "augmented_pool": {
+      "149": [
+        "08bf7370f763f9d72d1901fd8e2e9986354f8b010ab4904f8fca895d4539d64d",
+        "562184c99a0c66b2cfb08c8f0558a0aeb9b4f533acddd2472ea31953082b896c"
+      ],
+      "373": [
+        "59b57a602ff33545a823e0bd92ef7bbb386d7ea88f353d3b86b57782d5e49cb8",
+        "cd94ef2a3169668f167f23be9513a64640734813a2a3e8b4100883e4b1e62441"
+      ],
+      "2394": [
+        "9168fe3e04a1d39cd8e9c0f6945b9eee3e806421ca1f3cde5d0e3286796c7fb6",
+        "c8833d696535d999a3398b6ffedc50b0b31812e41b3dac7a84b4767f4d08b977"
+      ],
+      "2396": [
+        "851cd1069f1317ee32000ce7fcfc365bf0bddbfeeefa9608cb3bcdd2da0d32ce",
+        "87b9982b2f038d52ac28586e21a17163dddc4e115a65c649fbeae907d12bc48c",
+        "b6f99753850cac71d5739dee940cec1714f0d9a059ed4b5ba6acb405c3e1aaac"
+      ],
+      "2563": [
+        "080df679c1292e4449b23a512fa562dea45f0b2cab6eb658bcbe00e17f552325",
+        "66ed704b5de02f2db0784cd579e3dc3984c8f502b4a2f4725892c438bc35dc34",
+        "d4696dc7d18c57edc82bbe984cb2fed39e5f2b2a42274b845786aa42d60f5972"
+      ],
+      "5443": [
+        "be94b5a366cbe38138b26563bb0cb587b59cb3f907dbaaf93a22470abc9aa071",
+        "c149a55ae1b1715a9383f3bebd8c3d93e1836307d4df5499c4d6fd361cc50b9c",
+        "d08ea223baca09d5eb3d01571873063efc498a4e0584f292db3cadb4aff351f1"
+      ],
+      "9046": [
+        "1c3bdf2e3cfd02b7d24bb5aef5c9578049f9c74b5f15a3678a61f76ff14d101d",
+        "471d49a8a9fb78ba2c5a211b6136998623e87bb833fd7a77ad68a7dae1386977",
+        "f06bf4b117f8fcee2f8ab2ccff2419aef00035133e420910f0423f3515e61973"
+      ],
+      "12053": [
+        "0d95242307a7e63a106d5d7557e3d76c52f0ffd5a69af3a9836faa8e3a49cc41",
+        "23b9439e1e90f57fbcce42bcfbeae3b4e6517181bc3b8768ddd02ae63da3258d",
+        "90c7656f761925a01db8ec9375942f6427474722237e6b58795aed9c4c37e11e",
+        "f71de87802478b753db4511a3ec839b37716992b52de52b9d006df233a857214"
+      ]
+    },
+    "fixed_background": "4809292ea89b64b7fcecec5e27da2dd176892073800370806b421edebb58b697",
+    "background_definition": "unchanged root traces outside damaged net IDs; retained branches inside damaged nets",
+    "observer_package": "1d96dcf0d70178757bb446248d73633d0186e26a786ac3c0035c596813eec268",
+    "root_manifest": "results/architecture_flow_20261027/runs/heldout_clstm_like.small_s25_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_observation": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/clstm_like.small_s25/root",
+    "native": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/direct_native/clstm_like.small_s25/completion.json",
+    "augmented_pool_digest": "d753aba6fb3482cf2d5970eda6aa9bc3010f9ae10a41e75d90e086176591f99e",
+    "active": [
+      12053
+    ],
+    "augmented_evidence": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_observer_recovery_01/deficit/completion.json",
+    "superseding_receipt": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_observer_recovery_01/completion.json"
+  },
+  "conv_layer_s21": {
+    "tags": {
+      "circuit": "conv_layer",
+      "family": "hybrid_o",
+      "seed": 21,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "results/architecture_flow_20261027/runs/heldout_conv_layer_s21_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_execution": "failed",
+    "root_verified": false,
+    "damage": null,
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/conv_layer.blif": "27556467d1173692d5541c65b0b305dd034c046b08ecaf340c30cb3e88cd94f5",
+      "results/architecture_flow_20261027/runs/heldout_conv_layer_s21_hybrid_o_n60_w100_p0_place/packed.net": "24496d4dafc2416667c3f89339345ea026ed32ae53ae9263a8ab0aa331dd62cb",
+      "results/architecture_flow_20261027/runs/heldout_conv_layer_s21_hybrid_o_n60_w100_p0_place/placed.place": "09162ae6666ffeaa6b3aebcb1956df8649fdb3d6f9a2b00098d4893ba1a16fa7",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_conv_layer_s21_hybrid_o_n60_w100_p0_a0/packed.net": "24496d4dafc2416667c3f89339345ea026ed32ae53ae9263a8ab0aa331dd62cb",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_conv_layer_s21_hybrid_o_n60_w100_p0_a0/placed.place": "09162ae6666ffeaa6b3aebcb1956df8649fdb3d6f9a2b00098d4893ba1a16fa7"
+    }
+  },
+  "conv_layer_s23": {
+    "tags": {
+      "circuit": "conv_layer",
+      "family": "hybrid_o",
+      "seed": 23,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "results/architecture_flow_20261027/runs/heldout_conv_layer_s23_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_execution": "failed",
+    "root_verified": false,
+    "damage": null,
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/conv_layer.blif": "27556467d1173692d5541c65b0b305dd034c046b08ecaf340c30cb3e88cd94f5",
+      "results/architecture_flow_20261027/runs/heldout_conv_layer_s23_hybrid_o_n60_w100_p0_place/packed.net": "24496d4dafc2416667c3f89339345ea026ed32ae53ae9263a8ab0aa331dd62cb",
+      "results/architecture_flow_20261027/runs/heldout_conv_layer_s23_hybrid_o_n60_w100_p0_place/placed.place": "a113481e5e2a3b3bc4d80788aa9a9d9e9b1f20932b22cc5400818e3c02a4dc8f",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_conv_layer_s23_hybrid_o_n60_w100_p0_a0/packed.net": "24496d4dafc2416667c3f89339345ea026ed32ae53ae9263a8ab0aa331dd62cb",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_conv_layer_s23_hybrid_o_n60_w100_p0_a0/placed.place": "a113481e5e2a3b3bc4d80788aa9a9d9e9b1f20932b22cc5400818e3c02a4dc8f"
+    }
+  },
+  "conv_layer_s25": {
+    "tags": {
+      "circuit": "conv_layer",
+      "family": "hybrid_o",
+      "seed": 25,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "results/architecture_flow_20261027/runs/heldout_conv_layer_s25_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_execution": "failed",
+    "root_verified": false,
+    "damage": null,
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/conv_layer.blif": "27556467d1173692d5541c65b0b305dd034c046b08ecaf340c30cb3e88cd94f5",
+      "results/architecture_flow_20261027/runs/heldout_conv_layer_s25_hybrid_o_n60_w100_p0_place/packed.net": "24496d4dafc2416667c3f89339345ea026ed32ae53ae9263a8ab0aa331dd62cb",
+      "results/architecture_flow_20261027/runs/heldout_conv_layer_s25_hybrid_o_n60_w100_p0_place/placed.place": "3e63c769280374c778185ff41c03751432c97202f1b78fdcbfb76b8da893f538",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_conv_layer_s25_hybrid_o_n60_w100_p0_a0/packed.net": "24496d4dafc2416667c3f89339345ea026ed32ae53ae9263a8ab0aa331dd62cb",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_conv_layer_s25_hybrid_o_n60_w100_p0_a0/placed.place": "3e63c769280374c778185ff41c03751432c97202f1b78fdcbfb76b8da893f538"
+    }
+  },
+  "robot_rl_s21": {
+    "tags": {
+      "circuit": "robot_rl",
+      "family": "hybrid_o",
+      "seed": 21,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/robot_rl_s21/recovery/registration.json",
+    "root_execution": "completed",
+    "root_verified": true,
+    "damage": {
+      "3140": [
+        3
+      ],
+      "3438": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "3454": [
+        1,
+        3
+      ],
+      "3459": [
+        1
+      ],
+      "4075": [
+        1
+      ],
+      "4082": [
+        1
+      ],
+      "8785": [
+        1,
+        8,
+        10,
+        13,
+        20,
+        28,
+        29,
+        30,
+        31,
+        32,
+        35,
+        36,
+        40
+      ]
+    },
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/robot_rl.blif": "109d5a5bb0a01307d90fbce63dcf4dd163df79a9d25c2fc857cc350259423496",
+      "results/architecture_flow_20261027/runs/heldout_robot_rl_s21_hybrid_o_n60_w100_p0_place/packed.net": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "results/architecture_flow_20261027/runs/heldout_robot_rl_s21_hybrid_o_n60_w100_p0_place/placed.place": "9e64b364bf1c8e75dc55ca2200abca8a0fa78abc079d4a949b3fb392cd7b2b1a",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_robot_rl_s21_hybrid_o_n60_w100_p0_a0/packed.net": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_robot_rl_s21_hybrid_o_n60_w100_p0_a0/placed.place": "9e64b364bf1c8e75dc55ca2200abca8a0fa78abc079d4a949b3fb392cd7b2b1a"
+    },
+    "order": [
+      3140,
+      3438,
+      3454,
+      3459,
+      4075,
+      4082,
+      8785
+    ],
+    "root_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "109d5a5bb0a01307d90fbce63dcf4dd163df79a9d25c2fc857cc350259423496",
+      "graph": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "packed": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "placement": "9e64b364bf1c8e75dc55ca2200abca8a0fa78abc079d4a949b3fb392cd7b2b1a",
+      "route": "f09de0721e234a725dd175a5a94e286caf3646ecccb28a9fbcd6ad3980a3f3ca"
+    },
+    "reduced_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "109d5a5bb0a01307d90fbce63dcf4dd163df79a9d25c2fc857cc350259423496",
+      "graph": "d27dbabd1c97819a0647d642441a055fca95a9f0ec409fef8f0fed5790a7773c",
+      "packed": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "placement": "9e64b364bf1c8e75dc55ca2200abca8a0fa78abc079d4a949b3fb392cd7b2b1a",
+      "route": "c1cd108d7f5fb0f8462af426cc9075518b8642d46f2b3591cd1d9a0f4176a3b5"
+    },
+    "analysis": [
+      "--analysis",
+      "--device",
+      "fixture",
+      "--route_chan_width",
+      "100",
+      "--seed",
+      "21",
+      "--num_workers",
+      "1",
+      "--clock_modeling",
+      "ideal",
+      "--check_route",
+      "full",
+      "--verify_file_digests",
+      "off",
+      "--verify_route_file_switch_id",
+      "on",
+      "--timing_report_npaths",
+      "10",
+      "--merge_constant_generators",
+      "off",
+      "--read_rr_graph",
+      "{graph}",
+      "--net_file",
+      "{packed}",
+      "--place_file",
+      "{placement}",
+      "--route_file",
+      "{route}"
+    ],
+    "constraints_sha256": "ad64184474b84dba7f2f8d2ee114c0b6c3f9f9f4a034599b73cbec4530bd438b",
+    "budgets": {
+      "wirelength": 251413,
+      "SB_pairs": 10,
+      "CB_sources": 653
+    },
+    "CPD_s": 1.3354624073258492e-08,
+    "hold": "zero newly/worsened violating hold endpoints under frozen comparison",
+    "original_pool": {
+      "3140": [
+        "49e388e5be9cac6e06a8a4ecb1266d3c79e05981fc2eeefe42351d5c0d7c977e",
+        "6174b4901a14ed04cb5c14f2f9580303bd47a81c88ebca847b51bdc25a96c2d4"
+      ],
+      "3438": [
+        "0d89a5f512aee6385917ef749a77eda5dd666645638edd813250c4b413332b2e",
+        "589c4a7b7e67aa237118a51dd5caa1fc43297551caa25fadd7bf75670d76c5a4"
+      ],
+      "3454": [
+        "23e5440d437f772c372739bf0563a5be24dc9b269b3c2f140a0b3beeb84aa596",
+        "7b8797fd6929ec90a3d6b8184f380401b56b2b2e87cf03370b03b1f736efdb1a"
+      ],
+      "3459": [
+        "911eb3b8748e09827008e94e573e6a9c6ea782d626b7e7d09bf33f18b58346b6",
+        "9579e94199f3216485561689166305486d4570a98e2353e4b12428c607b462b9",
+        "f1e2a6c073d323cbb6fce865f43c3e32f0eb633616735eb8d8071e226ddc207c"
+      ],
+      "4075": [
+        "3b96e80ef3585486314ac1810bee879f99230788784ae06f8574fcdceaf5e0e5",
+        "c1f8216c7bf4ee204298cec6a38a7a64fa4f3bbf99931cfbe966bbb3076b623c"
+      ],
+      "4082": [
+        "a1927a4e6395e9182761293206ee2132b07a0c783ecf76100cb54007f8608770",
+        "e5622139f6abfcc744cbc03bfecb72bd2e8e43b038d2024b9ac4235f9625f0b8",
+        "e6ba4b2fc76e0a67fcbf5f5eb2c8d6654509fe19713f57e0a610df965dcb9949"
+      ],
+      "8785": [
+        "12d867cd5bcf642991615f4f51be98f203478d2a0fd633c416117ec6564d3b1e",
+        "29a65b121a896cd94489e776bf88effffb9cd55980235a290ff70e16d0f58b36",
+        "7ba72e277fc8ccf3ecd1d9aa790433fa649c1085c1364e94a9075042fe167f4b",
+        "7e89aceceaa65ec1bc4aef7c1743d28288fafaff194d680a633408b1c99908ab",
+        "7f35b35ff9f8adaae2ace8fffee8c472ffdbb9c3e5e838881da907c28e06936d",
+        "91453c2a0793ea026659c938c9f9c4a63d422b2315debe70aa7649247e18bae0",
+        "95cae3bce8425009982adc365f1c62e0af149938e545806e42dad64f224be42a",
+        "c0f160c37116dfb55ee5244a9e64f11b4bc2ad3f8f2dba29c09d71df3d1a6870"
+      ]
+    },
+    "original_pool_sha256": "89526dcbd3baed8d34d88a5e79e268e8a3d6846a0ce6f33a57464c36e8474908",
+    "native_trees": {
+      "3140": "49e388e5be9cac6e06a8a4ecb1266d3c79e05981fc2eeefe42351d5c0d7c977e",
+      "3438": "82c24cb5c16dab0a1b44da8c57227fa5571988ce43fc63ceb61472270e0ccfee",
+      "3454": "0e0ed08a7cee9d503e0628f9d2ef4f2b391b00d8a1f2cc9d911aaa8b8f98c442",
+      "3459": "9579e94199f3216485561689166305486d4570a98e2353e4b12428c607b462b9",
+      "4075": "04730ad018c193a7ef9bb9e857778d8053be7f58c61bcdd90da4376c2100dc12",
+      "4082": "1de71bd85271af20da18e8f6836d9dc17de4498b3db94aad2c5b7bf5ebf271ac",
+      "8785": "67bde99386c4d61dbac1e86d6a40c78ace58720067c126bb0ef31cc3814975df"
+    },
+    "augmented_pool": {
+      "3140": [
+        "49e388e5be9cac6e06a8a4ecb1266d3c79e05981fc2eeefe42351d5c0d7c977e",
+        "6174b4901a14ed04cb5c14f2f9580303bd47a81c88ebca847b51bdc25a96c2d4"
+      ],
+      "3438": [
+        "0d89a5f512aee6385917ef749a77eda5dd666645638edd813250c4b413332b2e",
+        "589c4a7b7e67aa237118a51dd5caa1fc43297551caa25fadd7bf75670d76c5a4",
+        "82c24cb5c16dab0a1b44da8c57227fa5571988ce43fc63ceb61472270e0ccfee"
+      ],
+      "3454": [
+        "0e0ed08a7cee9d503e0628f9d2ef4f2b391b00d8a1f2cc9d911aaa8b8f98c442",
+        "23e5440d437f772c372739bf0563a5be24dc9b269b3c2f140a0b3beeb84aa596",
+        "7b8797fd6929ec90a3d6b8184f380401b56b2b2e87cf03370b03b1f736efdb1a"
+      ],
+      "3459": [
+        "911eb3b8748e09827008e94e573e6a9c6ea782d626b7e7d09bf33f18b58346b6",
+        "9579e94199f3216485561689166305486d4570a98e2353e4b12428c607b462b9",
+        "f1e2a6c073d323cbb6fce865f43c3e32f0eb633616735eb8d8071e226ddc207c"
+      ],
+      "4075": [
+        "04730ad018c193a7ef9bb9e857778d8053be7f58c61bcdd90da4376c2100dc12",
+        "3b96e80ef3585486314ac1810bee879f99230788784ae06f8574fcdceaf5e0e5",
+        "c1f8216c7bf4ee204298cec6a38a7a64fa4f3bbf99931cfbe966bbb3076b623c"
+      ],
+      "4082": [
+        "1de71bd85271af20da18e8f6836d9dc17de4498b3db94aad2c5b7bf5ebf271ac",
+        "a1927a4e6395e9182761293206ee2132b07a0c783ecf76100cb54007f8608770",
+        "e5622139f6abfcc744cbc03bfecb72bd2e8e43b038d2024b9ac4235f9625f0b8",
+        "e6ba4b2fc76e0a67fcbf5f5eb2c8d6654509fe19713f57e0a610df965dcb9949"
+      ],
+      "8785": [
+        "12d867cd5bcf642991615f4f51be98f203478d2a0fd633c416117ec6564d3b1e",
+        "29a65b121a896cd94489e776bf88effffb9cd55980235a290ff70e16d0f58b36",
+        "67bde99386c4d61dbac1e86d6a40c78ace58720067c126bb0ef31cc3814975df",
+        "7ba72e277fc8ccf3ecd1d9aa790433fa649c1085c1364e94a9075042fe167f4b",
+        "7e89aceceaa65ec1bc4aef7c1743d28288fafaff194d680a633408b1c99908ab",
+        "7f35b35ff9f8adaae2ace8fffee8c472ffdbb9c3e5e838881da907c28e06936d",
+        "91453c2a0793ea026659c938c9f9c4a63d422b2315debe70aa7649247e18bae0",
+        "95cae3bce8425009982adc365f1c62e0af149938e545806e42dad64f224be42a",
+        "c0f160c37116dfb55ee5244a9e64f11b4bc2ad3f8f2dba29c09d71df3d1a6870"
+      ]
+    },
+    "fixed_background": "1bc8c9be0a9135cf93cd9a03b57e5015c251bb8a4e80a5cf405c733d0cfddf37",
+    "background_definition": "unchanged root traces outside damaged net IDs; retained branches inside damaged nets",
+    "observer_package": "1d96dcf0d70178757bb446248d73633d0186e26a786ac3c0035c596813eec268",
+    "root_manifest": "results/architecture_flow_20261027/runs/heldout_robot_rl_s21_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_observation": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/robot_rl_s21/root",
+    "native": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/direct_native/robot_rl_s21/completion.json",
+    "augmented_pool_digest": "6d473b28655354dbbb52913e0802b3b7bff70bbc06db6a2a37c5bb43dab0a440",
+    "active": [
+      3459
+    ],
+    "augmented_evidence": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/deficit/robot_rl_s21/completion.json"
+  },
+  "robot_rl_s23": {
+    "tags": {
+      "circuit": "robot_rl",
+      "family": "hybrid_o",
+      "seed": 23,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/robot_rl_s23/recovery/registration.json",
+    "root_execution": "completed",
+    "root_verified": true,
+    "damage": {
+      "3285": [
+        1
+      ],
+      "3420": [
+        1
+      ]
+    },
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/robot_rl.blif": "109d5a5bb0a01307d90fbce63dcf4dd163df79a9d25c2fc857cc350259423496",
+      "results/architecture_flow_20261027/runs/heldout_robot_rl_s23_hybrid_o_n60_w100_p0_place/packed.net": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "results/architecture_flow_20261027/runs/heldout_robot_rl_s23_hybrid_o_n60_w100_p0_place/placed.place": "d046acc1e0797a6bd04821cc2fa50e55d3a3d267b6f86117b42139a6d211d1f9",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_robot_rl_s23_hybrid_o_n60_w100_p0_a0/packed.net": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_robot_rl_s23_hybrid_o_n60_w100_p0_a0/placed.place": "d046acc1e0797a6bd04821cc2fa50e55d3a3d267b6f86117b42139a6d211d1f9"
+    },
+    "order": [
+      3285,
+      3420
+    ],
+    "root_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "109d5a5bb0a01307d90fbce63dcf4dd163df79a9d25c2fc857cc350259423496",
+      "graph": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "packed": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "placement": "d046acc1e0797a6bd04821cc2fa50e55d3a3d267b6f86117b42139a6d211d1f9",
+      "route": "0e4d2b0081dbde2ef84510370563e9d1ee8ae62de37de4453395e619f67a87ab"
+    },
+    "reduced_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "109d5a5bb0a01307d90fbce63dcf4dd163df79a9d25c2fc857cc350259423496",
+      "graph": "d27dbabd1c97819a0647d642441a055fca95a9f0ec409fef8f0fed5790a7773c",
+      "packed": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "placement": "d046acc1e0797a6bd04821cc2fa50e55d3a3d267b6f86117b42139a6d211d1f9",
+      "route": "a71e8f2a1fe67edecf55eea72ec8ab67af53da0745501e8ee2caa2405cda3ea3"
+    },
+    "analysis": [
+      "--analysis",
+      "--device",
+      "fixture",
+      "--route_chan_width",
+      "100",
+      "--seed",
+      "23",
+      "--num_workers",
+      "1",
+      "--clock_modeling",
+      "ideal",
+      "--check_route",
+      "full",
+      "--verify_file_digests",
+      "off",
+      "--verify_route_file_switch_id",
+      "on",
+      "--timing_report_npaths",
+      "10",
+      "--merge_constant_generators",
+      "off",
+      "--read_rr_graph",
+      "{graph}",
+      "--net_file",
+      "{packed}",
+      "--place_file",
+      "{placement}",
+      "--route_file",
+      "{route}"
+    ],
+    "constraints_sha256": "ad64184474b84dba7f2f8d2ee114c0b6c3f9f9f4a034599b73cbec4530bd438b",
+    "budgets": {
+      "wirelength": 250456,
+      "SB_pairs": 8,
+      "CB_sources": 522
+    },
+    "CPD_s": 1.2962213524758681e-08,
+    "hold": "zero newly/worsened violating hold endpoints under frozen comparison",
+    "original_pool": {
+      "3285": [
+        "4eeb024bc6505b5804d06290d5313cbfd9950d28b74e47414ca038140bdcb268",
+        "9b3ce9502048169d16e069ad04867451caf5c821180d1110a14469a6eed41cf5",
+        "db3d6e5c13904c879b02bd200373724d824af432b73560778a5f37a5ca2917f9"
+      ],
+      "3420": [
+        "1b385d9216e6b6ae4b47840fa26aaa049f6f3ce82412e5c9d9132f3a895368f6",
+        "49d05c45331d7ffa676601613124b0f23039dc6148450a2dde434a0c7775dff4",
+        "e3f7ff57615ebecb6abdd82645e464688daa0d11362e6a95ac8ee1943c9309ed"
+      ]
+    },
+    "original_pool_sha256": "54042e945f50301736b76108335c51f8411597bf53e64151c7defd02a7ba32ce",
+    "native_trees": {
+      "3285": "b927892822dd082627e8f230b42f2ff1cd47c07f70ffa04ee8cf326e20ec51bc",
+      "3420": "3ddc1e9b289626b37ecbbeeb7c9b0789297201ab7ca980fbe4e32add26cf1aa9"
+    },
+    "augmented_pool": {
+      "3285": [
+        "4eeb024bc6505b5804d06290d5313cbfd9950d28b74e47414ca038140bdcb268",
+        "9b3ce9502048169d16e069ad04867451caf5c821180d1110a14469a6eed41cf5",
+        "b927892822dd082627e8f230b42f2ff1cd47c07f70ffa04ee8cf326e20ec51bc",
+        "db3d6e5c13904c879b02bd200373724d824af432b73560778a5f37a5ca2917f9"
+      ],
+      "3420": [
+        "1b385d9216e6b6ae4b47840fa26aaa049f6f3ce82412e5c9d9132f3a895368f6",
+        "3ddc1e9b289626b37ecbbeeb7c9b0789297201ab7ca980fbe4e32add26cf1aa9",
+        "49d05c45331d7ffa676601613124b0f23039dc6148450a2dde434a0c7775dff4",
+        "e3f7ff57615ebecb6abdd82645e464688daa0d11362e6a95ac8ee1943c9309ed"
+      ]
+    },
+    "fixed_background": "577199349ba231ba96d06a99834a0fd30ce489637ce8f0256935dd311d430161",
+    "background_definition": "unchanged root traces outside damaged net IDs; retained branches inside damaged nets",
+    "observer_package": "1d96dcf0d70178757bb446248d73633d0186e26a786ac3c0035c596813eec268",
+    "root_manifest": "results/architecture_flow_20261027/runs/heldout_robot_rl_s23_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_observation": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/robot_rl_s23/root",
+    "native": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/direct_native/robot_rl_s23/completion.json",
+    "augmented_pool_digest": "013c45b25b9c20c838b448d7f91b99f6f7df97d26a9db85a9d55d8a22588be12",
+    "active": [
+      3285
+    ],
+    "augmented_evidence": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/deficit/robot_rl_s23/completion.json"
+  },
+  "robot_rl_s25": {
+    "tags": {
+      "circuit": "robot_rl",
+      "family": "hybrid_o",
+      "seed": 25,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/robot_rl_s25/recovery/registration.json",
+    "root_execution": "completed",
+    "root_verified": true,
+    "damage": {
+      "4607": [
+        1
+      ],
+      "6201": [
+        7
+      ],
+      "7651": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "8395": [
+        2
+      ]
+    },
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/robot_rl.blif": "109d5a5bb0a01307d90fbce63dcf4dd163df79a9d25c2fc857cc350259423496",
+      "results/architecture_flow_20261027/runs/heldout_robot_rl_s25_hybrid_o_n60_w100_p0_place/packed.net": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "results/architecture_flow_20261027/runs/heldout_robot_rl_s25_hybrid_o_n60_w100_p0_place/placed.place": "597ca6fb6c3631d5569f4d7ce818117d92f43ffeac8fc84c9384834dabf12eeb",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_robot_rl_s25_hybrid_o_n60_w100_p0_a0/packed.net": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_robot_rl_s25_hybrid_o_n60_w100_p0_a0/placed.place": "597ca6fb6c3631d5569f4d7ce818117d92f43ffeac8fc84c9384834dabf12eeb"
+    },
+    "order": [
+      4607,
+      6201,
+      7651,
+      8395
+    ],
+    "root_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "109d5a5bb0a01307d90fbce63dcf4dd163df79a9d25c2fc857cc350259423496",
+      "graph": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "packed": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "placement": "597ca6fb6c3631d5569f4d7ce818117d92f43ffeac8fc84c9384834dabf12eeb",
+      "route": "a9bfd2e43a11c3c39a7efebabd3c3eda4fc01ceb53d17676e13796e479d30820"
+    },
+    "reduced_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "109d5a5bb0a01307d90fbce63dcf4dd163df79a9d25c2fc857cc350259423496",
+      "graph": "d27dbabd1c97819a0647d642441a055fca95a9f0ec409fef8f0fed5790a7773c",
+      "packed": "6ac1353890390865763ed194d56f6a41befc75816c48d58fb1fab2312fcfc318",
+      "placement": "597ca6fb6c3631d5569f4d7ce818117d92f43ffeac8fc84c9384834dabf12eeb",
+      "route": "f15d5d405da78beee79fa96c62d844171cfc47eaf03fb5c525a734255fbc8d5e"
+    },
+    "analysis": [
+      "--analysis",
+      "--device",
+      "fixture",
+      "--route_chan_width",
+      "100",
+      "--seed",
+      "25",
+      "--num_workers",
+      "1",
+      "--clock_modeling",
+      "ideal",
+      "--check_route",
+      "full",
+      "--verify_file_digests",
+      "off",
+      "--verify_route_file_switch_id",
+      "on",
+      "--timing_report_npaths",
+      "10",
+      "--merge_constant_generators",
+      "off",
+      "--read_rr_graph",
+      "{graph}",
+      "--net_file",
+      "{packed}",
+      "--place_file",
+      "{placement}",
+      "--route_file",
+      "{route}"
+    ],
+    "constraints_sha256": "ad64184474b84dba7f2f8d2ee114c0b6c3f9f9f4a034599b73cbec4530bd438b",
+    "budgets": {
+      "wirelength": 253929,
+      "SB_pairs": 21,
+      "CB_sources": 664
+    },
+    "CPD_s": 1.2865213783186391e-08,
+    "hold": "zero newly/worsened violating hold endpoints under frozen comparison",
+    "original_pool": {
+      "4607": [
+        "1a323dc8f970ba49768b0d84181a8871e32320b1470a01d50ea3285d327b9483",
+        "eed25f0d29d66a1b052ae0d562ae3eaa96161157793b036967fbe5447f460b96"
+      ],
+      "6201": [
+        "2dd7b90a2e091f20c18f8a0fb89e1c47386673af40d5e01c3c98c73dea586a30",
+        "39584785222a53bd1a1a269300c74f6f39014d0632531475364e5eba318fa708",
+        "aacaab2b7436882827fe3f35eb3969b1ba2133a65e67ba9e6600467143fa0824"
+      ],
+      "7651": [
+        "0ec4d4bfc4eb43591d718190b42a0492b29767d39f84fa0c200a845893034f41",
+        "3124d20e392360e65ce99947f0312b70bb832056da9110f87c5a161f4ea00617",
+        "3b1bb6d7d076762c64ad394db59a96399512eec15abb147b69a373ad289c4d74",
+        "58796a2cfd0b0f23ed3157de8cf7230e56fec17afe6e4d1a10f90cf44ce09251",
+        "b57f8b051d2d029c54220c09e16a829e9fecd770a18cec13593862c45b392778",
+        "c2f146de473bab679a1d9243b83009f30850ae26aa5daf9d2b13d4badc4878bc"
+      ],
+      "8395": [
+        "03abd6ba5cd51683d8846c309a851c9bb7c498ecef34c2271efc2dbbf2838c89",
+        "3a36904c03083ba88da44c46b2da36897206a9c83323f84b1e55194df4f7f6d8",
+        "4e8e1a7c5b4c46d603ec76e8b4dd75dac6a35f0f03c63d7da54ab6f8c7d08a0c"
+      ]
+    },
+    "original_pool_sha256": "df2866d8d079e940314768694fc53986288b62012ac0ab258e47e193f347a118",
+    "native_trees": {
+      "4607": "eed25f0d29d66a1b052ae0d562ae3eaa96161157793b036967fbe5447f460b96",
+      "6201": "1ec5465889dbfbec5ed7e84ea7d86d3fd74187549df20a6e460a72f2d31c40da",
+      "7651": "aeefe89e30b78c1917d193ca570271fce41304e78a751df0da1c5d1c020050b5",
+      "8395": "c60a57f0c851f217b4dbea645aa1c98585e6d86e0532ff44e7c8046437cc8fec"
+    },
+    "augmented_pool": {
+      "4607": [
+        "1a323dc8f970ba49768b0d84181a8871e32320b1470a01d50ea3285d327b9483",
+        "eed25f0d29d66a1b052ae0d562ae3eaa96161157793b036967fbe5447f460b96"
+      ],
+      "6201": [
+        "1ec5465889dbfbec5ed7e84ea7d86d3fd74187549df20a6e460a72f2d31c40da",
+        "2dd7b90a2e091f20c18f8a0fb89e1c47386673af40d5e01c3c98c73dea586a30",
+        "39584785222a53bd1a1a269300c74f6f39014d0632531475364e5eba318fa708",
+        "aacaab2b7436882827fe3f35eb3969b1ba2133a65e67ba9e6600467143fa0824"
+      ],
+      "7651": [
+        "0ec4d4bfc4eb43591d718190b42a0492b29767d39f84fa0c200a845893034f41",
+        "3124d20e392360e65ce99947f0312b70bb832056da9110f87c5a161f4ea00617",
+        "3b1bb6d7d076762c64ad394db59a96399512eec15abb147b69a373ad289c4d74",
+        "58796a2cfd0b0f23ed3157de8cf7230e56fec17afe6e4d1a10f90cf44ce09251",
+        "aeefe89e30b78c1917d193ca570271fce41304e78a751df0da1c5d1c020050b5",
+        "b57f8b051d2d029c54220c09e16a829e9fecd770a18cec13593862c45b392778",
+        "c2f146de473bab679a1d9243b83009f30850ae26aa5daf9d2b13d4badc4878bc"
+      ],
+      "8395": [
+        "03abd6ba5cd51683d8846c309a851c9bb7c498ecef34c2271efc2dbbf2838c89",
+        "3a36904c03083ba88da44c46b2da36897206a9c83323f84b1e55194df4f7f6d8",
+        "4e8e1a7c5b4c46d603ec76e8b4dd75dac6a35f0f03c63d7da54ab6f8c7d08a0c",
+        "c60a57f0c851f217b4dbea645aa1c98585e6d86e0532ff44e7c8046437cc8fec"
+      ]
+    },
+    "fixed_background": "3b52a6dcb244c6ef0b04fc7738ab7129de537bef11cb7975a4809bb33a33577f",
+    "background_definition": "unchanged root traces outside damaged net IDs; retained branches inside damaged nets",
+    "observer_package": "1d96dcf0d70178757bb446248d73633d0186e26a786ac3c0035c596813eec268",
+    "root_manifest": "results/architecture_flow_20261027/runs/heldout_robot_rl_s25_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_observation": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/robot_rl_s25/root",
+    "native": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/direct_native/robot_rl_s25/completion.json",
+    "augmented_pool_digest": "cc224d039b890e4be2ddb1f5008826f12b2c5b3d347c70035a4a45637b263155",
+    "active": [
+      6201,
+      7651,
+      8395
+    ],
+    "augmented_evidence": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/deficit/robot_rl_s25/completion.json"
+  },
+  "tpu_like.small.os_s21": {
+    "tags": {
+      "circuit": "tpu_like.small.os",
+      "family": "hybrid_o",
+      "seed": 21,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/tpu_like.small.os_s21/recovery/registration.json",
+    "root_execution": "completed",
+    "root_verified": true,
+    "damage": {
+      "1092": [
+        1
+      ],
+      "2307": [
+        1
+      ],
+      "3637": [
+        1
+      ],
+      "5051": [
+        1
+      ],
+      "6075": [
+        1
+      ],
+      "14697": [
+        70
+      ],
+      "19886": [
+        128,
+        260,
+        340,
+        502
+      ],
+      "21958": [
+        1
+      ],
+      "22150": [
+        1
+      ]
+    },
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/tpu_like.small.os.blif": "09a234fc53c32ade9e2f592938e7761eeae15cc9dbc444750d5d7b190313b40d",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s21_hybrid_o_n60_w100_p0_place/packed.net": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s21_hybrid_o_n60_w100_p0_place/placed.place": "a55908b360aae42962356574b2651bf1a0bb8e97c11ef91cd5ca79de75855ef3",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s21_hybrid_o_n60_w100_p0_a0/packed.net": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s21_hybrid_o_n60_w100_p0_a0/placed.place": "a55908b360aae42962356574b2651bf1a0bb8e97c11ef91cd5ca79de75855ef3"
+    },
+    "order": [
+      1092,
+      2307,
+      3637,
+      5051,
+      6075,
+      14697,
+      19886,
+      21958,
+      22150
+    ],
+    "root_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "09a234fc53c32ade9e2f592938e7761eeae15cc9dbc444750d5d7b190313b40d",
+      "graph": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "packed": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "placement": "a55908b360aae42962356574b2651bf1a0bb8e97c11ef91cd5ca79de75855ef3",
+      "route": "cc5310688d6154c6ffd9775d545047d245c071631eeb5c63f58f475eb87df8e1"
+    },
+    "reduced_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "09a234fc53c32ade9e2f592938e7761eeae15cc9dbc444750d5d7b190313b40d",
+      "graph": "d27dbabd1c97819a0647d642441a055fca95a9f0ec409fef8f0fed5790a7773c",
+      "packed": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "placement": "a55908b360aae42962356574b2651bf1a0bb8e97c11ef91cd5ca79de75855ef3",
+      "route": "bd78c763f299e570040cf1eba92aae2fc7ec8cbb2d0dd1fa8116f29c008d1093"
+    },
+    "analysis": [
+      "--analysis",
+      "--device",
+      "fixture",
+      "--route_chan_width",
+      "100",
+      "--seed",
+      "21",
+      "--num_workers",
+      "1",
+      "--clock_modeling",
+      "ideal",
+      "--check_route",
+      "full",
+      "--verify_file_digests",
+      "off",
+      "--verify_route_file_switch_id",
+      "on",
+      "--timing_report_npaths",
+      "10",
+      "--merge_constant_generators",
+      "off",
+      "--read_rr_graph",
+      "{graph}",
+      "--net_file",
+      "{packed}",
+      "--place_file",
+      "{placement}",
+      "--route_file",
+      "{route}"
+    ],
+    "constraints_sha256": "a2165179dcdd033eb137a3d1cdfb703cefb87c0cfc0c9d6e67ed69bb85c908ab",
+    "budgets": {
+      "wirelength": 361440,
+      "SB_pairs": 35,
+      "CB_sources": 1561
+    },
+    "CPD_s": 7.87598519735866e-09,
+    "hold": "zero newly/worsened violating hold endpoints under frozen comparison",
+    "original_pool": {
+      "1092": [
+        "6ff383b713cb0e4fe365e73742c921bc7692f3176d1ad5b2724e06b63467732d",
+        "78ad069c14f3f6c9310a96770d71f120fe3d44236f47d9c814b88fc63df9b7b8",
+        "ecd1f582c66eb64f9c5e4a7e5537104c788ceaa3e12d2e5a3f0a55bcec6d5795"
+      ],
+      "2307": [
+        "979e8616f1dae1200edcd8ef0fc53e49ff814c0890de746c9f9c033aba622a67",
+        "d06da3df6e2df9382e1855574d1b46ad71fee54da6fdafc46c6c8167d110ceb4"
+      ],
+      "3637": [
+        "21810918e9634764eb2f3b471a1bcc08ce80ee17e9c48b3e4959947f67657600",
+        "68dd0dc44204ed00d4ce19c51b37c06de9fe45656e0903230aa03d2d440b850a"
+      ],
+      "5051": [
+        "a21a0f719811a00103d39ed83afc01c7ff53f440ebf326205c5b27e77924f34b",
+        "fabc68db4c35c58088aa1bd36d36117e18ccda1e486d59ef38741da234e3c6d3"
+      ],
+      "6075": [
+        "785e16e52e4f25b7a07b454fb3b0a35921753a6129e5484decd3bba2fe277a31",
+        "a6c607c3c86b926567c1abccc1afa84341fccfed7b39956d0cc6126397a6ab85",
+        "b90e95dcc4aa2839bc7d6657f5b2625ebbaab37b7af17d191139b4ff940d44c6"
+      ],
+      "14697": [
+        "a92bd73bbfb992b05b7ac9af31395386d295afdb11d2ffdd5c53a029d4abee22",
+        "add3468444e46da5e9f35334f91278f7a8141f923a4d8b03fc8da2f8b35facd6"
+      ],
+      "19886": [
+        "6ddddfae5b81c45ae892a6f5f7980deb433e68a2ab5d0b705f557d9ab0b8fe8e",
+        "a646a7b7990520698b206e9c9c3ac7cf3b0d621fae64cc33602a00dd9d7ad80c",
+        "f88c6f15b750f56cbdff8ef44c4d4d6c9889a4157edb1bf0df6d7badc3aeacce"
+      ],
+      "21958": [
+        "0d1b9e85e2bf7ed7f7bd71306fe901eff6b9de761b5f6da0f524a0cd50dbc545",
+        "45667280f7d5281eee836620e97a528e94d8b6761d2aa6bcae1a4cd07a977dfc",
+        "7fd90b3f866ad37a5a398a3806927e4de2142f73cb57db36ed8453e150db1bc7"
+      ],
+      "22150": [
+        "a8f9aeb85f9b67e0331ea7123ef0fff6c85c9510cf867da3be3f54611315e5a1",
+        "c564c5ac70361be0ba84456af52f6c855e350743ceb42da2eef16fceaee941cb",
+        "cf0f507c4991480e0fc4178845f824ecf7ca546d610fe7b22f3dcdae1dc28316"
+      ]
+    },
+    "original_pool_sha256": "a602c230e1db107f7ad27506091e0bddf9c570404fa9a039e6a65955f9c9335e",
+    "native_trees": {
+      "1092": "ecd1f582c66eb64f9c5e4a7e5537104c788ceaa3e12d2e5a3f0a55bcec6d5795",
+      "2307": "8d9c1c53639099d9a354854fd0f7e4840eae16e04bc03b005e766c995018fde9",
+      "3637": "f881d440ff8ad4051b15766e24a709362e3a314b15cd4e43f9ea97c9d98e313c",
+      "5051": "a21a0f719811a00103d39ed83afc01c7ff53f440ebf326205c5b27e77924f34b",
+      "6075": "96cbaf573849ed0fdacec7ef19d74850fd0752a2ebf7040e68e5894484823eab",
+      "14697": "3e60126cd73df71530d3c439bfb648581a77681a22107880ae788e50b1105bd9",
+      "19886": "3eab68b1f7bead242907f600b6d6646442cf437a56fe98a83b5e7d91bd0e7672",
+      "21958": "9e9f1ea0d0f0bd6fe3f7147187450c8736074aad227ec7c4107b5beebd011587",
+      "22150": "d787b5566250f629282fadecb8bd56bee5e3db420797aec3d85d22c74ac8377b"
+    },
+    "augmented_pool": {
+      "1092": [
+        "6ff383b713cb0e4fe365e73742c921bc7692f3176d1ad5b2724e06b63467732d",
+        "78ad069c14f3f6c9310a96770d71f120fe3d44236f47d9c814b88fc63df9b7b8",
+        "ecd1f582c66eb64f9c5e4a7e5537104c788ceaa3e12d2e5a3f0a55bcec6d5795"
+      ],
+      "2307": [
+        "8d9c1c53639099d9a354854fd0f7e4840eae16e04bc03b005e766c995018fde9",
+        "979e8616f1dae1200edcd8ef0fc53e49ff814c0890de746c9f9c033aba622a67",
+        "d06da3df6e2df9382e1855574d1b46ad71fee54da6fdafc46c6c8167d110ceb4"
+      ],
+      "3637": [
+        "21810918e9634764eb2f3b471a1bcc08ce80ee17e9c48b3e4959947f67657600",
+        "68dd0dc44204ed00d4ce19c51b37c06de9fe45656e0903230aa03d2d440b850a",
+        "f881d440ff8ad4051b15766e24a709362e3a314b15cd4e43f9ea97c9d98e313c"
+      ],
+      "5051": [
+        "a21a0f719811a00103d39ed83afc01c7ff53f440ebf326205c5b27e77924f34b",
+        "fabc68db4c35c58088aa1bd36d36117e18ccda1e486d59ef38741da234e3c6d3"
+      ],
+      "6075": [
+        "785e16e52e4f25b7a07b454fb3b0a35921753a6129e5484decd3bba2fe277a31",
+        "96cbaf573849ed0fdacec7ef19d74850fd0752a2ebf7040e68e5894484823eab",
+        "a6c607c3c86b926567c1abccc1afa84341fccfed7b39956d0cc6126397a6ab85",
+        "b90e95dcc4aa2839bc7d6657f5b2625ebbaab37b7af17d191139b4ff940d44c6"
+      ],
+      "14697": [
+        "3e60126cd73df71530d3c439bfb648581a77681a22107880ae788e50b1105bd9",
+        "a92bd73bbfb992b05b7ac9af31395386d295afdb11d2ffdd5c53a029d4abee22",
+        "add3468444e46da5e9f35334f91278f7a8141f923a4d8b03fc8da2f8b35facd6"
+      ],
+      "19886": [
+        "3eab68b1f7bead242907f600b6d6646442cf437a56fe98a83b5e7d91bd0e7672",
+        "6ddddfae5b81c45ae892a6f5f7980deb433e68a2ab5d0b705f557d9ab0b8fe8e",
+        "a646a7b7990520698b206e9c9c3ac7cf3b0d621fae64cc33602a00dd9d7ad80c",
+        "f88c6f15b750f56cbdff8ef44c4d4d6c9889a4157edb1bf0df6d7badc3aeacce"
+      ],
+      "21958": [
+        "0d1b9e85e2bf7ed7f7bd71306fe901eff6b9de761b5f6da0f524a0cd50dbc545",
+        "45667280f7d5281eee836620e97a528e94d8b6761d2aa6bcae1a4cd07a977dfc",
+        "7fd90b3f866ad37a5a398a3806927e4de2142f73cb57db36ed8453e150db1bc7",
+        "9e9f1ea0d0f0bd6fe3f7147187450c8736074aad227ec7c4107b5beebd011587"
+      ],
+      "22150": [
+        "a8f9aeb85f9b67e0331ea7123ef0fff6c85c9510cf867da3be3f54611315e5a1",
+        "c564c5ac70361be0ba84456af52f6c855e350743ceb42da2eef16fceaee941cb",
+        "cf0f507c4991480e0fc4178845f824ecf7ca546d610fe7b22f3dcdae1dc28316",
+        "d787b5566250f629282fadecb8bd56bee5e3db420797aec3d85d22c74ac8377b"
+      ]
+    },
+    "fixed_background": "1f1d3ba724e8c3c7b0ebcb8158df625cb93be2a7c5ea4a21b2afd488ac317812",
+    "background_definition": "unchanged root traces outside damaged net IDs; retained branches inside damaged nets",
+    "observer_package": "1d96dcf0d70178757bb446248d73633d0186e26a786ac3c0035c596813eec268",
+    "root_manifest": "results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s21_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_observation": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/tpu_like.small.os_s21/root",
+    "native": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/direct_native/tpu_like.small.os_s21/completion.json",
+    "augmented_pool_digest": "9097c8bc9c4db73f5cfcdd499fb41c02b560859b7b4d42418666d88404253055",
+    "active": [
+      1092,
+      6075,
+      22150
+    ],
+    "augmented_evidence": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/deficit/tpu_like.small.os_s21/completion.json"
+  },
+  "tpu_like.small.os_s23": {
+    "tags": {
+      "circuit": "tpu_like.small.os",
+      "family": "hybrid_o",
+      "seed": 23,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/tpu_like.small.os_s23/recovery/registration.json",
+    "root_execution": "completed",
+    "root_verified": true,
+    "damage": {
+      "1941": [
+        1
+      ],
+      "7365": [
+        1
+      ],
+      "14169": [
+        1
+      ],
+      "14360": [
+        17
+      ],
+      "14487": [
+        4,
+        5
+      ],
+      "15469": [
+        99
+      ],
+      "17346": [
+        1
+      ],
+      "19886": [
+        596
+      ],
+      "20577": [
+        3
+      ],
+      "21864": [
+        2
+      ]
+    },
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/tpu_like.small.os.blif": "09a234fc53c32ade9e2f592938e7761eeae15cc9dbc444750d5d7b190313b40d",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s23_hybrid_o_n60_w100_p0_place/packed.net": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s23_hybrid_o_n60_w100_p0_place/placed.place": "9aac40de4015fcc3b6f11d321b39a4a688ba09367659438e2f021ff1a9578432",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s23_hybrid_o_n60_w100_p0_a0/packed.net": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s23_hybrid_o_n60_w100_p0_a0/placed.place": "9aac40de4015fcc3b6f11d321b39a4a688ba09367659438e2f021ff1a9578432"
+    },
+    "order": [
+      1941,
+      7365,
+      14169,
+      14360,
+      14487,
+      15469,
+      17346,
+      19886,
+      20577,
+      21864
+    ],
+    "root_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "09a234fc53c32ade9e2f592938e7761eeae15cc9dbc444750d5d7b190313b40d",
+      "graph": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "packed": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "placement": "9aac40de4015fcc3b6f11d321b39a4a688ba09367659438e2f021ff1a9578432",
+      "route": "3e61712a7ff4f62a9af80b668710c274aa1a705ebe001f7e25c3f4d35d2c123a"
+    },
+    "reduced_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "09a234fc53c32ade9e2f592938e7761eeae15cc9dbc444750d5d7b190313b40d",
+      "graph": "d27dbabd1c97819a0647d642441a055fca95a9f0ec409fef8f0fed5790a7773c",
+      "packed": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "placement": "9aac40de4015fcc3b6f11d321b39a4a688ba09367659438e2f021ff1a9578432",
+      "route": "e872d59700de360151e86bceae3d7b5adba0e6153990073d052d4208d3ca31e4"
+    },
+    "analysis": [
+      "--analysis",
+      "--device",
+      "fixture",
+      "--route_chan_width",
+      "100",
+      "--seed",
+      "23",
+      "--num_workers",
+      "1",
+      "--clock_modeling",
+      "ideal",
+      "--check_route",
+      "full",
+      "--verify_file_digests",
+      "off",
+      "--verify_route_file_switch_id",
+      "on",
+      "--timing_report_npaths",
+      "10",
+      "--merge_constant_generators",
+      "off",
+      "--read_rr_graph",
+      "{graph}",
+      "--net_file",
+      "{packed}",
+      "--place_file",
+      "{placement}",
+      "--route_file",
+      "{route}"
+    ],
+    "constraints_sha256": "a2165179dcdd033eb137a3d1cdfb703cefb87c0cfc0c9d6e67ed69bb85c908ab",
+    "budgets": {
+      "wirelength": 352871,
+      "SB_pairs": 37,
+      "CB_sources": 1623
+    },
+    "CPD_s": 7.140162239238634e-09,
+    "hold": "zero newly/worsened violating hold endpoints under frozen comparison",
+    "original_pool": {
+      "1941": [
+        "4eb69ada65f317a7586d27f89115a65667b08de53a77d0d1bd5b4ec598904fae",
+        "5501b864adfdd9cf2869d7629d2643f5d31d692faa081ff25d1f90d7277004e8",
+        "f2093ff22c6edb20705e1be1bac1d928c1d9b6eecc1ad832f6713af2596e42ec"
+      ],
+      "7365": [
+        "443b718f7b83ba131f01ea0a4981d4c53f356f84782214ba35707c80ebe83756",
+        "cab19858e18fc9eb6b96df95deb4131fbeeb1e0797a068235164465bf30fb36b"
+      ],
+      "14169": [
+        "04fdbb4651d0c107ac54893dc7993f893fbc535977607487a1799c559cb7532e",
+        "90b6a629dea6c78ebe93d25133cc8cd38b5bd23e3ceefd6c72bd3ff149887ecf"
+      ],
+      "14360": [
+        "cb5db3c7728e09ec2f7e01436be39035edc36fe4c695688ba102998337bdf08a",
+        "f6bab9cb5cb251e34aaa0e27399a5c3434c82d5ca3fe863768210667808b42d4",
+        "fee415b177c2feee1a3a44dcf5079a240aae0dac91869c9ccfaaf4d0f1cde6ee"
+      ],
+      "14487": [
+        "4b6a62f091e12ccc0846da65dd480d4635de3b6342be7c8cf9ef848d47af2717",
+        "d4bafb565380566339d63dd35834aaa3bd1239af8f203d81acf8337b79e619bc",
+        "f02d8fff4f8b0a147ac46f71455007488c3b5fd4176b9dcff99314ab3da97c84"
+      ],
+      "15469": [
+        "03720641ea4af09da79edfe1b6c5802d09f22ca88fb280e5649c785cddc56eea",
+        "bb2bef5a28a4cf1ec9035db9e166a6accc59fffaf55dc51f7fe24b12926eb8ef"
+      ],
+      "17346": [
+        "26bd0e495a73982198bb622cc0da7862f3df9d884f9472e64e4f18cdc82569d6",
+        "e51c81671be043de72294bed8a9358a64be630fa4a5a215ca79a42e4215f845e"
+      ],
+      "19886": [
+        "5daaf84898b710aaeea82475455002d60ca3fbf1db43d208253651fb5cd0405b",
+        "b2ddff1a1668232260195e02651c31147a2cf2c39c14ee7db886f008a6e08a29"
+      ],
+      "20577": [
+        "527e4ef314a7355db6969c3768f321980f0a8136f3032ce1969b8569f967daab",
+        "cec8ab98e5ed5052a0303105ee21eeafd11705497576ce8f9b305e93e620d56d"
+      ],
+      "21864": [
+        "1a88b36dc2e3559128e915a31d24579db13bfa709dc0a21bfe492ea01f7dbf92",
+        "c8303d7ae5a14e300e9e2b1805e049722fd2cc8ab67663a5dce4ff67daa6e1ce"
+      ]
+    },
+    "original_pool_sha256": "589d3409370af01430d42c04df1e6895726576197a1630f8a9c64622fa1cc518",
+    "native_trees": {
+      "1941": "4eb69ada65f317a7586d27f89115a65667b08de53a77d0d1bd5b4ec598904fae",
+      "7365": "758b6926a6fa511b4dd4ebc243e825ca57ed5e38d87a6c16e90c9559b870163f",
+      "14169": "a9a3ee6758613288258a3d6e1de20d901bd72f96ba9ade406029dfcf0c728087",
+      "14360": "08062dc9a13de76e2bce401a6b4d1407547552095424ff391f2d3dce60c43a42",
+      "14487": "d16ba14d6737b4393ff9529a91ffe1749ec8ee8b02641eca6966eb372344214b",
+      "15469": "bb2bef5a28a4cf1ec9035db9e166a6accc59fffaf55dc51f7fe24b12926eb8ef",
+      "17346": "26bd0e495a73982198bb622cc0da7862f3df9d884f9472e64e4f18cdc82569d6",
+      "19886": "5daaf84898b710aaeea82475455002d60ca3fbf1db43d208253651fb5cd0405b",
+      "20577": "9170fee73714fb30026bc88362e4757c5411c12dad8feb8789c3052287e23410",
+      "21864": "1a88b36dc2e3559128e915a31d24579db13bfa709dc0a21bfe492ea01f7dbf92"
+    },
+    "augmented_pool": {
+      "1941": [
+        "4eb69ada65f317a7586d27f89115a65667b08de53a77d0d1bd5b4ec598904fae",
+        "5501b864adfdd9cf2869d7629d2643f5d31d692faa081ff25d1f90d7277004e8",
+        "f2093ff22c6edb20705e1be1bac1d928c1d9b6eecc1ad832f6713af2596e42ec"
+      ],
+      "7365": [
+        "443b718f7b83ba131f01ea0a4981d4c53f356f84782214ba35707c80ebe83756",
+        "758b6926a6fa511b4dd4ebc243e825ca57ed5e38d87a6c16e90c9559b870163f",
+        "cab19858e18fc9eb6b96df95deb4131fbeeb1e0797a068235164465bf30fb36b"
+      ],
+      "14169": [
+        "04fdbb4651d0c107ac54893dc7993f893fbc535977607487a1799c559cb7532e",
+        "90b6a629dea6c78ebe93d25133cc8cd38b5bd23e3ceefd6c72bd3ff149887ecf",
+        "a9a3ee6758613288258a3d6e1de20d901bd72f96ba9ade406029dfcf0c728087"
+      ],
+      "14360": [
+        "08062dc9a13de76e2bce401a6b4d1407547552095424ff391f2d3dce60c43a42",
+        "cb5db3c7728e09ec2f7e01436be39035edc36fe4c695688ba102998337bdf08a",
+        "f6bab9cb5cb251e34aaa0e27399a5c3434c82d5ca3fe863768210667808b42d4",
+        "fee415b177c2feee1a3a44dcf5079a240aae0dac91869c9ccfaaf4d0f1cde6ee"
+      ],
+      "14487": [
+        "4b6a62f091e12ccc0846da65dd480d4635de3b6342be7c8cf9ef848d47af2717",
+        "d16ba14d6737b4393ff9529a91ffe1749ec8ee8b02641eca6966eb372344214b",
+        "d4bafb565380566339d63dd35834aaa3bd1239af8f203d81acf8337b79e619bc",
+        "f02d8fff4f8b0a147ac46f71455007488c3b5fd4176b9dcff99314ab3da97c84"
+      ],
+      "15469": [
+        "03720641ea4af09da79edfe1b6c5802d09f22ca88fb280e5649c785cddc56eea",
+        "bb2bef5a28a4cf1ec9035db9e166a6accc59fffaf55dc51f7fe24b12926eb8ef"
+      ],
+      "17346": [
+        "26bd0e495a73982198bb622cc0da7862f3df9d884f9472e64e4f18cdc82569d6",
+        "e51c81671be043de72294bed8a9358a64be630fa4a5a215ca79a42e4215f845e"
+      ],
+      "19886": [
+        "5daaf84898b710aaeea82475455002d60ca3fbf1db43d208253651fb5cd0405b",
+        "b2ddff1a1668232260195e02651c31147a2cf2c39c14ee7db886f008a6e08a29"
+      ],
+      "20577": [
+        "527e4ef314a7355db6969c3768f321980f0a8136f3032ce1969b8569f967daab",
+        "9170fee73714fb30026bc88362e4757c5411c12dad8feb8789c3052287e23410",
+        "cec8ab98e5ed5052a0303105ee21eeafd11705497576ce8f9b305e93e620d56d"
+      ],
+      "21864": [
+        "1a88b36dc2e3559128e915a31d24579db13bfa709dc0a21bfe492ea01f7dbf92",
+        "c8303d7ae5a14e300e9e2b1805e049722fd2cc8ab67663a5dce4ff67daa6e1ce"
+      ]
+    },
+    "fixed_background": "1f1a5b912948eb56ec8972f258a4a6e36cdff26887accf4ec86bb3e9308814fd",
+    "background_definition": "unchanged root traces outside damaged net IDs; retained branches inside damaged nets",
+    "observer_package": "1d96dcf0d70178757bb446248d73633d0186e26a786ac3c0035c596813eec268",
+    "root_manifest": "results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s23_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_observation": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/tpu_like.small.os_s23/root",
+    "native": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/direct_native/tpu_like.small.os_s23/completion.json",
+    "augmented_pool_digest": "946ab3b11058e4d5e7a70d5f6b77a3f647721c0896514248407fed95cc2416a7",
+    "active": [
+      1941,
+      14169
+    ],
+    "augmented_evidence": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/deficit/tpu_like.small.os_s23/completion.json"
+  },
+  "tpu_like.small.os_s25": {
+    "tags": {
+      "circuit": "tpu_like.small.os",
+      "family": "hybrid_o",
+      "seed": 25,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/tpu_like.small.os_s25/recovery/registration.json",
+    "root_execution": "completed",
+    "root_verified": true,
+    "damage": {
+      "2118": [
+        1
+      ],
+      "4926": [
+        1
+      ],
+      "4941": [
+        1
+      ],
+      "4942": [
+        1
+      ],
+      "8019": [
+        1
+      ],
+      "20125": [
+        1
+      ],
+      "21173": [
+        1
+      ],
+      "21268": [
+        1
+      ],
+      "21355": [
+        2
+      ],
+      "21904": [
+        2
+      ]
+    },
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/tpu_like.small.os.blif": "09a234fc53c32ade9e2f592938e7761eeae15cc9dbc444750d5d7b190313b40d",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s25_hybrid_o_n60_w100_p0_place/packed.net": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s25_hybrid_o_n60_w100_p0_place/placed.place": "62534cc08d4a9fe4ab7b6a998a709ff4855493d6125af772f09e17e5320e7285",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s25_hybrid_o_n60_w100_p0_a0/packed.net": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s25_hybrid_o_n60_w100_p0_a0/placed.place": "62534cc08d4a9fe4ab7b6a998a709ff4855493d6125af772f09e17e5320e7285"
+    },
+    "order": [
+      2118,
+      4926,
+      4941,
+      4942,
+      8019,
+      20125,
+      21173,
+      21268,
+      21355,
+      21904
+    ],
+    "root_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "09a234fc53c32ade9e2f592938e7761eeae15cc9dbc444750d5d7b190313b40d",
+      "graph": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "packed": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "placement": "62534cc08d4a9fe4ab7b6a998a709ff4855493d6125af772f09e17e5320e7285",
+      "route": "7b6455c8102bfc762dafda3a806d29b73bf50734b5b0b9665f1b27fc8fe6d62f"
+    },
+    "reduced_inputs": {
+      "binary": "cad1d5671ae5dbbe6c7fbdbf21243ed46f43a5d08dcd6b541d3f08b26b8c189a",
+      "architecture": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "circuit": "09a234fc53c32ade9e2f592938e7761eeae15cc9dbc444750d5d7b190313b40d",
+      "graph": "d27dbabd1c97819a0647d642441a055fca95a9f0ec409fef8f0fed5790a7773c",
+      "packed": "bf620e19b9e487a4574089250e53934aebb452dd3034472bcb0c5ff49513343d",
+      "placement": "62534cc08d4a9fe4ab7b6a998a709ff4855493d6125af772f09e17e5320e7285",
+      "route": "e65bce655be818aafbe5286149317ff0efe9e7b69052325db9148ccad0b6f658"
+    },
+    "analysis": [
+      "--analysis",
+      "--device",
+      "fixture",
+      "--route_chan_width",
+      "100",
+      "--seed",
+      "25",
+      "--num_workers",
+      "1",
+      "--clock_modeling",
+      "ideal",
+      "--check_route",
+      "full",
+      "--verify_file_digests",
+      "off",
+      "--verify_route_file_switch_id",
+      "on",
+      "--timing_report_npaths",
+      "10",
+      "--merge_constant_generators",
+      "off",
+      "--read_rr_graph",
+      "{graph}",
+      "--net_file",
+      "{packed}",
+      "--place_file",
+      "{placement}",
+      "--route_file",
+      "{route}"
+    ],
+    "constraints_sha256": "a2165179dcdd033eb137a3d1cdfb703cefb87c0cfc0c9d6e67ed69bb85c908ab",
+    "budgets": {
+      "wirelength": 356145,
+      "SB_pairs": 35,
+      "CB_sources": 1722
+    },
+    "CPD_s": 7.724019646104807e-09,
+    "hold": "zero newly/worsened violating hold endpoints under frozen comparison",
+    "original_pool": {
+      "2118": [
+        "74b17dfc58e7ab05b9ccf95e93e42c382071a28b215141622766865a6b810057",
+        "86ec56cd40cc50f7ec30489e864528e98d1cf5e29fc5f6acf095e52a5504aeb1"
+      ],
+      "4926": [
+        "59a4a1465dd2466136ec5bc16dae630630ffd32bf696e6c3ba7f3893746765f8",
+        "994255490d726b663560504053dfa2f0762f4768049ce1d0593b2fd9a107616d",
+        "b2093adbb936f3380b21d03592fc59e0b7b5224d829120124aaf8af05b386502"
+      ],
+      "4941": [
+        "3da4d19684d7839d66b2fa7e03f86c3d7a430dbb7409d1e4b7a2aaf20f6e839d",
+        "d80278f85847c02bac227fa39e9c27be5640d8edef77d92a4ee271683d48bbc5",
+        "de41ef028925e2ad3cd4b95a9398a4d2f4e7aac050920d06f69af3782579d47d"
+      ],
+      "4942": [
+        "82c3ef02c31170734ac795e51303ff0d790194c1b8c10b22432c5a15123664fe",
+        "86261c789116e3581513fc6c1154d67e3ee37d39954798327583ac9d11b522c6",
+        "c88e5d8eccc1d2855949b50c7fb5f655d300e4bc29aace2b3e01cf57b2ce8991"
+      ],
+      "8019": [
+        "6ca92079ab65de9c43c7c30f7062e4851d985231c964c75387088f63364fe791",
+        "81d79a09b542d920dbe5b319182126a18a315813284487c0fcbe6a866ae98a41",
+        "8a74180dd2c6f22e253f417cc51252b2d972f78da241581032345c7d7b47e573"
+      ],
+      "20125": [
+        "0907510adad04e29663fd022f402f49ab5decbf51d997aa4084f0d42cd3e5270",
+        "5cc4d2a61c7f922e18e31128a27d9c6d5f8c86ffc4a183ecf30692fbe6c7c581",
+        "a91c01fa0a8cde30be9bddfea649ed20408a7c7a316251071ef05d65a514e581"
+      ],
+      "21173": [
+        "2bb0e45d91663adf8856489682a01c07d3838e119c02046dbca1f152e979cbf0",
+        "7cadfe9fd938bf1cdda281467bdc8581ae0b3d36ac27e42a36aa612c784208a2"
+      ],
+      "21268": [
+        "b5c0465d4e31ac9628b95c4746bcec4af7f98bdb97b74e0d4b1c2eb293e01044",
+        "ef4964bb94a9cd6ad17602cabeb3f31b49b13517f0bc18f5ba40f92b93d048cf"
+      ],
+      "21355": [
+        "4a8aaea6c47bc51d9f5d68d145314cdf8a55aeb0d8d916e9e3853f851fe8c8aa",
+        "87d9c3b83bb90eac6b548684566a809d5037b1750cb54bdcc0fae9c0a0503576"
+      ],
+      "21904": [
+        "084a71c5babdf9d2ccd94ea1f48799341bf4e08947de6826cf7719fef45c75df",
+        "2163f88af3d4245cb97e83e7f34774e0de379b5cc8f061da0910830893abc834",
+        "8bef5a98c251a898e4669aa64bef0546fcfd21488f97c90413d15d0d0a348e99"
+      ]
+    },
+    "original_pool_sha256": "c78717adcbd754b3a460dac34e70435d49ff7240d5b488bdde4f75f3a37474ac",
+    "native_trees": {
+      "2118": "86ec56cd40cc50f7ec30489e864528e98d1cf5e29fc5f6acf095e52a5504aeb1",
+      "4926": "37dc9eaf3ec733055c065d1f4c0f29400484e1797bcc41a8c7db5778d80ae701",
+      "4941": "3da4d19684d7839d66b2fa7e03f86c3d7a430dbb7409d1e4b7a2aaf20f6e839d",
+      "4942": "c8c4e7aa5201fd6ef57724989aa12f105d8f3ba2a49d230efd20bc867d2c4403",
+      "8019": "8a74180dd2c6f22e253f417cc51252b2d972f78da241581032345c7d7b47e573",
+      "20125": "a2bf9d0f94f7d32c8cbcf2073fb2883763495c5e8b6b13dbf12fc1bae58b7eda",
+      "21173": "888032af24759a93131372c8aa3faac5efbd50d72558313334555c3d2978e24d",
+      "21268": "b0c714b719204d953ee1196cae0ffef5e0c2e949be926207139b19537de6af72",
+      "21355": "331f6804040984617fec888fb9940fd9576f410bf80297da639c4e3998883b30",
+      "21904": "e171f09b5a5ee21ce965cea7314c7e155347f5c17a8a9743d30fdcc9b14baf8d"
+    },
+    "augmented_pool": {
+      "2118": [
+        "74b17dfc58e7ab05b9ccf95e93e42c382071a28b215141622766865a6b810057",
+        "86ec56cd40cc50f7ec30489e864528e98d1cf5e29fc5f6acf095e52a5504aeb1"
+      ],
+      "4926": [
+        "37dc9eaf3ec733055c065d1f4c0f29400484e1797bcc41a8c7db5778d80ae701",
+        "59a4a1465dd2466136ec5bc16dae630630ffd32bf696e6c3ba7f3893746765f8",
+        "994255490d726b663560504053dfa2f0762f4768049ce1d0593b2fd9a107616d",
+        "b2093adbb936f3380b21d03592fc59e0b7b5224d829120124aaf8af05b386502"
+      ],
+      "4941": [
+        "3da4d19684d7839d66b2fa7e03f86c3d7a430dbb7409d1e4b7a2aaf20f6e839d",
+        "d80278f85847c02bac227fa39e9c27be5640d8edef77d92a4ee271683d48bbc5",
+        "de41ef028925e2ad3cd4b95a9398a4d2f4e7aac050920d06f69af3782579d47d"
+      ],
+      "4942": [
+        "82c3ef02c31170734ac795e51303ff0d790194c1b8c10b22432c5a15123664fe",
+        "86261c789116e3581513fc6c1154d67e3ee37d39954798327583ac9d11b522c6",
+        "c88e5d8eccc1d2855949b50c7fb5f655d300e4bc29aace2b3e01cf57b2ce8991",
+        "c8c4e7aa5201fd6ef57724989aa12f105d8f3ba2a49d230efd20bc867d2c4403"
+      ],
+      "8019": [
+        "6ca92079ab65de9c43c7c30f7062e4851d985231c964c75387088f63364fe791",
+        "81d79a09b542d920dbe5b319182126a18a315813284487c0fcbe6a866ae98a41",
+        "8a74180dd2c6f22e253f417cc51252b2d972f78da241581032345c7d7b47e573"
+      ],
+      "20125": [
+        "0907510adad04e29663fd022f402f49ab5decbf51d997aa4084f0d42cd3e5270",
+        "5cc4d2a61c7f922e18e31128a27d9c6d5f8c86ffc4a183ecf30692fbe6c7c581",
+        "a2bf9d0f94f7d32c8cbcf2073fb2883763495c5e8b6b13dbf12fc1bae58b7eda",
+        "a91c01fa0a8cde30be9bddfea649ed20408a7c7a316251071ef05d65a514e581"
+      ],
+      "21173": [
+        "2bb0e45d91663adf8856489682a01c07d3838e119c02046dbca1f152e979cbf0",
+        "7cadfe9fd938bf1cdda281467bdc8581ae0b3d36ac27e42a36aa612c784208a2",
+        "888032af24759a93131372c8aa3faac5efbd50d72558313334555c3d2978e24d"
+      ],
+      "21268": [
+        "b0c714b719204d953ee1196cae0ffef5e0c2e949be926207139b19537de6af72",
+        "b5c0465d4e31ac9628b95c4746bcec4af7f98bdb97b74e0d4b1c2eb293e01044",
+        "ef4964bb94a9cd6ad17602cabeb3f31b49b13517f0bc18f5ba40f92b93d048cf"
+      ],
+      "21355": [
+        "331f6804040984617fec888fb9940fd9576f410bf80297da639c4e3998883b30",
+        "4a8aaea6c47bc51d9f5d68d145314cdf8a55aeb0d8d916e9e3853f851fe8c8aa",
+        "87d9c3b83bb90eac6b548684566a809d5037b1750cb54bdcc0fae9c0a0503576"
+      ],
+      "21904": [
+        "084a71c5babdf9d2ccd94ea1f48799341bf4e08947de6826cf7719fef45c75df",
+        "2163f88af3d4245cb97e83e7f34774e0de379b5cc8f061da0910830893abc834",
+        "8bef5a98c251a898e4669aa64bef0546fcfd21488f97c90413d15d0d0a348e99",
+        "e171f09b5a5ee21ce965cea7314c7e155347f5c17a8a9743d30fdcc9b14baf8d"
+      ]
+    },
+    "fixed_background": "ecb3a39eb616b7ef1483572c4d176b13883ee0aa1092271f51c7ea16b891ef8f",
+    "background_definition": "unchanged root traces outside damaged net IDs; retained branches inside damaged nets",
+    "observer_package": "1d96dcf0d70178757bb446248d73633d0186e26a786ac3c0035c596813eec268",
+    "root_manifest": "results/architecture_flow_20261027/runs/heldout_tpu_like.small.os_s25_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_observation": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/supply/tpu_like.small.os_s25/root",
+    "native": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/direct_native/tpu_like.small.os_s25/completion.json",
+    "augmented_pool_digest": "321116680438e161a8cbea1625f2a4920bcf915fe856963246f88cd2385ab291",
+    "active": [
+      4926,
+      4941,
+      4942,
+      8019
+    ],
+    "augmented_evidence": "research/dac_v14_20261112/budgeted_repair_dev_20261128/p0_supply_confirmation_01/deficit/tpu_like.small.os_s25/completion.json"
+  },
+  "tpu_like.small.ws_s21": {
+    "tags": {
+      "circuit": "tpu_like.small.ws",
+      "family": "hybrid_o",
+      "seed": 21,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s21_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_execution": "failed",
+    "root_verified": false,
+    "damage": null,
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/tpu_like.small.ws.blif": "50be37c9e091fa42bc869f56f91d160224b36329413480624dcf62787ea08838",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s21_hybrid_o_n60_w100_p0_place/packed.net": "3c746a78196b703e9660c3cf475f0708b50c060773a76b68624892a305795274",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s21_hybrid_o_n60_w100_p0_place/placed.place": "e8d76d6cbf89eb4b69d79c0dd2fae51b8116462f2db893e37cc7eb2cad988df4",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s21_hybrid_o_n60_w100_p0_a0/packed.net": "3c746a78196b703e9660c3cf475f0708b50c060773a76b68624892a305795274",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s21_hybrid_o_n60_w100_p0_a0/placed.place": "e8d76d6cbf89eb4b69d79c0dd2fae51b8116462f2db893e37cc7eb2cad988df4"
+    }
+  },
+  "tpu_like.small.ws_s23": {
+    "tags": {
+      "circuit": "tpu_like.small.ws",
+      "family": "hybrid_o",
+      "seed": 23,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s23_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_execution": "timeout",
+    "root_verified": false,
+    "damage": null,
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/tpu_like.small.ws.blif": "50be37c9e091fa42bc869f56f91d160224b36329413480624dcf62787ea08838",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s23_hybrid_o_n60_w100_p0_place/packed.net": "3c746a78196b703e9660c3cf475f0708b50c060773a76b68624892a305795274",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s23_hybrid_o_n60_w100_p0_place/placed.place": "55b144fe59f336648128f75d95b0b61491f28a3342eab9e20c8158a0aa5dff81",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s23_hybrid_o_n60_w100_p0_a0/packed.net": "3c746a78196b703e9660c3cf475f0708b50c060773a76b68624892a305795274",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s23_hybrid_o_n60_w100_p0_a0/placed.place": "55b144fe59f336648128f75d95b0b61491f28a3342eab9e20c8158a0aa5dff81"
+    }
+  },
+  "tpu_like.small.ws_s25": {
+    "tags": {
+      "circuit": "tpu_like.small.ws",
+      "family": "hybrid_o",
+      "seed": 25,
+      "size": 60,
+      "width": 100,
+      "stage": "heldout",
+      "placement": "p0",
+      "operation": "route",
+      "router": "A0",
+      "variant": null,
+      "config": null
+    },
+    "source": "results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s25_hybrid_o_n60_w100_p0_a0/manifest.json",
+    "root_execution": "timeout",
+    "root_verified": false,
+    "damage": null,
+    "root_timeout_s": 1800,
+    "shared_inputs": {
+      "artifacts/bin/baseline/vpr": "37cc22c8b1b5d9d378e25379e85afcb7e56b5f1f6f72e3e9186e5e107ed5ce62",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/import_only.xml": "d955f6de48e0458efc7ea1f2a2b7421ace821082c8c8673d1d62808793843583",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/hybrid_o/rr_graph.xml": "c3e14267d6971825ea7cf7d69c295b8efaead78de0bc22ec2bca0f0a95d67b9f",
+      "benchmarks/downloads/beyond_flatland/tpu_like.small.ws.blif": "50be37c9e091fa42bc869f56f91d160224b36329413480624dcf62787ea08838",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s25_hybrid_o_n60_w100_p0_place/packed.net": "3c746a78196b703e9660c3cf475f0708b50c060773a76b68624892a305795274",
+      "results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s25_hybrid_o_n60_w100_p0_place/placed.place": "c94e6c6ce81c4fa51382c3509fec9ab600f8c6e9677fa0a0410944d5fbcd3057",
+      "results/architecture_flow_20261027/benchmark_models/n60_w100/manifest.json": "f46250ad48cd4f37264863dcfad42a86ffe159fa3399edd23eca44d58ed21ae9",
+      "results/architecture_flow_20261027/benchmark_protocol.json": "a21af6c1a5d9462d9baaeef60d606913e0aa9b441166b4dfded7f1ba891beb74",
+      "results/architecture_flow_20261027/capacity_selection.json": "49515edbf1baff780f85ad5d5bbe7da4267e8009fa40f32500a05ec106b4c3fa"
+    },
+    "private_inputs": {
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s25_hybrid_o_n60_w100_p0_a0/packed.net": "3c746a78196b703e9660c3cf475f0708b50c060773a76b68624892a305795274",
+      "/inspire/hdd/global_user/guoruiyuan-253208540291/FPGA_routing_acceleration/3D_FPGA_routing/results/architecture_flow_20261027/runs/heldout_tpu_like.small.ws_s25_hybrid_o_n60_w100_p0_a0/placed.place": "c94e6c6ce81c4fa51382c3509fec9ab600f8c6e9677fa0a0410944d5fbcd3057"
+    }
+  }
+}

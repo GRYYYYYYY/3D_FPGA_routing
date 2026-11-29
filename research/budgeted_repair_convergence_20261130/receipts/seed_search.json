@@ -1,0 +1,26 @@
+{
+  "command": [
+    "rg",
+    "--hidden",
+    "--no-ignore",
+    "-U",
+    "-l",
+    "-e",
+    "(?i)(?:[_-]s|seed[_ =:-]*)(?:190027|190029)(?:[^0-9]|$)|\"seeds?\"\\s*:\\s*(?:\\[\\s*(?:\\d+\\s*,\\s*)*)?(?:190027|190029)\\b",
+    "-g",
+    "*registration*.json",
+    "-g",
+    "*manifest*.json",
+    "-g",
+    "*protocol*.json",
+    "-g",
+    "!.git",
+    "research",
+    "results",
+    "configs",
+    "docs"
+  ],
+  "checked_run_names": 2594,
+  "matches": [],
+  "historical_checkout": "."
+}
