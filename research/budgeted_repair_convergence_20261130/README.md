@@ -38,7 +38,17 @@ py="$ROUTING_DATA/.venv/bin/python"
 "$py" confirm.py search
 "$py" confirm.py freeze
 "$py" confirm.py run
+"$py" audit_results.py
 "$py" tables.py
+"$py" verdict.py
 ```
 
 `online.py` 是方法工作进程，`deadline.run(ctx, tag, method, phase, weight)` 提供带总期限和 CPU 记账的入口。完整控制规则见 [算法规范](algorithm_spec.md)。开发、确认的运行清单允许从已有终结回执续跑；新的独立计时需要使用新的研究副本。
+
+下载器使用上游 `IY2002/Beyond-Flatland` 提交 `84ba44acf1bad597bc5a9d1f615415870e178a86`。索引生成器另有可核对的 Git 来源。以下命令应输出 `526da6a89090b969e6dc84aa51dde691e1ed88af1e14763b0d08dff8d51508fb`，与观察包登记一致。
+
+```sh
+git show cdcd931f5af6a2599ebdef735fb54b91b148d151:research/dac_v14_20261112/standalone_observation_dev_02/build_joint_graph_indexes_v1.py | sha256sum
+```
+
+[大文件索引和运行时摘要](asset_manifest.json) 中的路径相对历史数据根解析。[共享准备成本](receipts/shared_preparation.json) 列出旧布局、原根路由及观察的耗时，并单列历史减供给批次和 k4 静态索引构建成本。
