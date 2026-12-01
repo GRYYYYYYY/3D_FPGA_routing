@@ -74,5 +74,14 @@ def audit():
 if __name__=='__main__':
     result=audit()
     out=ROOT/'input_audit.json'
-    if out.exists():assert result==read(out) or rt.digest(result)==rt.digest(read(out))
+    if out.exists():
+        fresh=rt.json.loads(rt.json.dumps(result))
+        def normalized(record):
+            # Baseline tracked files also exist in a new worktree. Raw data paths
+            # elsewhere remain absolute because the original seals bind them.
+            part='/research/'+FROZEN.name+'/'
+            record['files']={(k.split(part)[-1] if part in k and '/runs/' not in k.split(part)[-1] else k):v
+                             for k,v in record['files'].items()}
+            return record
+        assert normalized(fresh)==normalized(read(out))
     else:write(out,result)
