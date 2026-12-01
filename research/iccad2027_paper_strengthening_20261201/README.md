@@ -1,0 +1,24 @@
+# ICCAD 2027 scope and ranking study
+
+An all-open deficit-aware tree priority reduced search checks in every paired case. It still returned exactly the same four routes as ordinary all-open search. The restricted rule passed all four, including the two timing-rejected development cases. Two TPU seeds account for both successful all-open repairs. Wall-time and quality trade-offs are reported per root. [Decision](FINAL_ICCAD_READINESS_DECISION.md) · [English manuscript](paper/FINAL_MANUSCRIPT.md) · [Typeset advisor PDF](paper/ADVISOR_REVIEW.pdf)
+
+## Evidence
+
+The base remote branch pointed to 0ca5e6379cbac30b2e2a14850e305d5cf77a5fbc and the original frozen branch to 4adfe8712ba8cd894fb970fa26961c348b34f4ac. A separate worktree was created. The previous held-out worktree was clean and the main worktree already had 463 status entries. Both previous input audits were run before launching the new arms, including the earlier held-out receipt comparison. The prior manuscript SHA256 is a2d1c2b61dcef56eba0cec3853db3d0cf5a4022d4c095d5b28aa70ada732f5bb. Preregistration commit 35c280ce1 precedes all new selections. The four cases match their archived native route, packing, placement, graph, mask, budgets, net order and complete candidate topology identities. Results cover only this architecture and mask.
+
+- [Registration](experiment_m4/registration.json), [method definitions](experiment_m4/method_spec.md) and [case manifest](experiment_m4/case_manifest.csv) seal the rule and point to the prior raw/pool audits. [Candidate rankings](experiment_m4/candidate_rankings.json) preserve the priority key for every eligible tree of every M4 net.
+- [Results](experiment_m4/results.csv) contain 32 independent arms. A uses the checked native state and one selection, including a fresh final observation when a tuple is returned. B restarts at the root and times the full online arm. All arms include input validation; A preparation includes regeneration of sealed TPU candidates. Wall and child CPU are per arm. Native phase includes its observation. Stage times and nested observation/STA times overlap. FULL bounds use the VPR nonconfigurable-check duration and total flow duration with rounding; exclusive FULL time is unavailable. Empty final fields denote a stall. The mode B first-solution field is empty on rejected arms.
+- [Raw evidence index](experiment_m4/verification.json) records each server-local measured file and hash; [compact physical/STA receipts](experiment_m4/sta_receipts/) give each route, complete route hash, sealed inputs, endpoint vector, logs and observation hashes. Rejected emitted routes are retained. Inspect the local files alongside the [analysis](experiment_m4/analysis.md). Counts are by root, never by observation or candidate.
+- [Algorithm properties](theory/FINAL_ALGORITHM_PROPERTIES.md), [mechanism matrix](paper/PRIOR_ART_DIFFERENCE_MATRIX.md), [claim ledger](paper/CLAIM_EVIDENCE_MATRIX.md), [figures](paper/FIGURES/), [source tables](paper/TABLES/), [bibliography](paper/REFERENCES.bib) and [submission checklist](paper/SUBMISSION_CHECKLIST.md) support advisor review. The optional new mask was omitted under the registered stopping rule.
+
+## Verification and reproduction
+
+From this directory in the delivered server worktree, run:
+
+```bash
+bash reproduce.sh verify
+```
+
+This checks the small-file inventory, repeats the raw input and historical pool audits, reassesses every new routed observation, rehashes local routes and receipt attachments, and compares regenerated exports. For a new set of independent A/B runs, use an empty linked worktree at this branch and run `bash reproduce.sh run` in the same research subdirectory. It checks the registered protocols, keeps the delivered files intact and writes new exports under `local/reproduced/`. Compare statuses, resource vectors, route hashes and K; absolute paths, timing and observation timestamps vary. The original hardware data, frozen observation software and runtime bindings are required. The main repository's .venv Python, convergence archive, prior core native adapter and Hybrid-O graph caches must be available in their recorded locations. The large experiment files are stored under the server path given by each measured-file record, inside `local/{A,B}/<case>/<method>/`.
+
+For paper regeneration use `bash reproduce.sh paper` on the evidence server. It extracts real RR hops for Fig. 1, regenerates plots with matplotlib, builds tables from the per-arm records and archived manifests, synchronizes the Markdown exhibits and compiles the PDF. The layout requires Pandoc, pdfLaTeX, BibTeX, natbib, booktabs, tabularx and the standard Times/Courier fonts. Set PANDOC to a compatible installed executable if needed. The PDF is a provisional anonymous two-column review layout. The paper command does not launch routing. The raw server paths in this internal evidence package require redaction for any future anonymous artifact.
