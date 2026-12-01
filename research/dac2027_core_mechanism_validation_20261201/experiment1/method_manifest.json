@@ -1,0 +1,33 @@
+{
+  "D1": "frozen actual-overage rule",
+  "D2critical": "top K max raw setup criticality among damaged sinks",
+  "D2fanout": "top K by total root sink count",
+  "tie": "ascending integer net id",
+  "D3": "Python random.Random(seed).sample(registered net order,K); restore net order",
+  "seeds": [
+    20261201,
+    20261202,
+    20261203,
+    20261204,
+    20261205,
+    20261206,
+    20261207,
+    20261208,
+    20261209,
+    20261210,
+    20261211,
+    20261212,
+    20261213,
+    20261214,
+    20261215,
+    20261216,
+    20261217,
+    20261218,
+    20261219,
+    20261220
+  ],
+  "D4": "all damaged nets",
+  "mode_A": "sealed pool, one forward per draw, fresh FULL/STA on every distinct structural tuple per root. Identical tuples reference receipt; no STA for stuck.",
+  "mode_B": "fresh 600 s online native prefix, actual tree generation, one forward, first-feasible stop as frozen. Independent D1/D2critical/D2fanout/D4. Run first random seed per distinct drawn set online, duplicates replay that member (no speed attribution).",
+  "significance": "also enumerate all equal-size singleton sets structurally, exact uniform chance per case and product for independent draws; descriptive conditional inference on two selected cases."
+}
