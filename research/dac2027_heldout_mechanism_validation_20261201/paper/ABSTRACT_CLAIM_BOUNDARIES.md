@@ -1,0 +1,7 @@
+# Abstract wording and scope
+
+Use “Held-out mechanism confirmation on the previously frozen seed cohort.” The overall repair outcomes were already available. The incremental evidence comes from independent online runs with matched alternatives and matched participant count. State four comparable roots out of five registered damaged roots, three paired gains, one identical route, and one applicability limit. Name the designs showing a gain and report M3's three successes if discussing unrestricted selection.
+
+Use “a shortage of one to three CB sources with spare SB budget on the evaluated fabric.” The validated trade for each directly contributing net is one additional SB pair for one fewer CB source. Physical supply reduction and the post-reconnection operating deficit need separate descriptions. Report complete physical and fresh timing checks, CPD relative to the root, and the endpoint hold condition. Positive hold slack may decrease. The acceptance contract also records setup changes.
+
+Keep cross-architecture universality, blind testing, statistical significance across designs, minimum net count, absence of indirect contributors, and speed or QoR dominance outside the abstract. Timing comparisons are descriptive shared-host measurements. Established router capabilities and identical-route tree controls are described in the main text. [Results](../results.csv) · [Theoretical scope](../theory/FINAL_THEORETICAL_BOUNDARIES.md)
