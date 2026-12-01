@@ -12,6 +12,18 @@ def main():
         if path not in files:files[path]=sha(path)
         assert files[path]==h,path
     for p,h in audit['files'].items():check(p,h)
+    for p,h in read(PANEL/'registration.json')['source_sha256'].items():check(p,h)
+    for p,h in read(ROOT/'runtime_v2/binding.json')['sha256'].items():check(p,h)
+    for info in audit['cases'].values():
+        for name in ('original','reduced'):
+            cache=info['context'][name]['full_graph_cache']
+            directory=Path(cache['path'])
+            check(directory/'completion.json',cache['completion_sha256'])
+            full=read(directory/'completion.json')
+            parent=Path(full['parent_cache'])
+            check(parent/'completion.json',full['parent_completion_sha256'])
+            for loc in (parent,directory):
+                for p,h in read(loc/'completion.json')['payload_sha256'].items():check(loc/p,h)
     for num in (1,2):
         d=ROOT/f'experiment{num}'
         reg=read(d/'registration.json')
@@ -30,6 +42,9 @@ def main():
                 for p,h in obs['paths'].items():check(p,h)
                 check(obs['route'],obs['route_sha256'])
                 regfile=next(Path(p) for p in obs['paths'] if p.endswith('/registration.json'))
+                for path,entry in read(regfile.parent/'input_seal.json')['inputs'].items():
+                    assert entry['passed']
+                    check(path,entry['sha256'])
                 obsreg=read(regfile)
                 cfg=read(obsreg['input_config'])
                 check(obsreg['input_config'],obsreg['input_sha256'])
@@ -56,8 +71,10 @@ def main():
     for tag,spec in read(ROOT/'experiment2/topology_comparison.json').items():
         check(spec['reconstructed_file'],spec['sha256'])
         p=rt.problem(rt.dev_context(tag))
-        for n,trees in read(spec['reconstructed_file']).items():
-            for k,t in trees.items():
+        import gzip
+        with gzip.open(spec['reconstructed_file'],'rt') as archive:
+            for line in archive:
+                n,k,t=json.loads(line)
                 t['edges']={int(v):tuple(e) for v,e in t['edges'].items()}
                 t['sinks']={int(i):v for i,v in t['sinks'].items()}
                 assert p.add(int(n),t,'verify')==k

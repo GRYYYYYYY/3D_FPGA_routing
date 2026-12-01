@@ -94,8 +94,12 @@ def results2():
                        for n,rows in p.pool.items()}
         orig_pick,orig_conflicts=select_counted(ctx,original,keys,ctx['order'],pool_constraints(ctx,original))
         inventory=rebuild(p,keys,active)
-        local=ROOT/'local/tree'/tag/'reconstructed_pool.json'
-        write(local,{n:{k:r['tree'] for k,r in trees.items()} for n,trees in p.pool.items()})
+        local=ROOT/'local/tree'/tag/'reconstructed_pool.jsonl.gz'
+        import gzip,json
+        with gzip.open(local,'wt',compresslevel=1) as archive:
+            for n,trees in p.pool.items():
+                for k,r in trees.items():
+                    archive.write(json.dumps([n,k,r['tree']],separators=(',',':'))+'\n')
         stats=top[tag]=dict(reconstructed_file=str(local),sha256=sha(local),methods={})
         for m in ('T1','T2','T3'):
             mode='T3' if m=='T3' else 'tree'
